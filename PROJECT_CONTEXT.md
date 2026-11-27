@@ -3,6 +3,11 @@
 ## Overview
 This repository contains the marketing website for **JSR NetSol Pvt. Ltd.**, an enterprise IT infrastructure and cybersecurity system integrator. The site is primarily a **static, multi-page HTML** website intended to communicate capability, credibility, and drive inbound leads (consultation/quote requests).
 
+## Branches & Production
+- **`v2`** holds the current production site: a snapshot of `main` at commit `d0bc711` ("customer logos"), taken 2026-11-27.
+- Do not disturb the production site. Build new work on separate feature branches, and merge only after review.
+- `v1` is an older snapshot (commit `2a9bfd3`, 28 Jul 2026). It is kept for reference only.
+
 ## Business Profile
 JSR NetSol delivers end-to-end infrastructure design, supply, implementation, and support across:
 - Servers / Compute
