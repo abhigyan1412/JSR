@@ -490,6 +490,12 @@
                   <textarea id="contactMessage" name="message" class="form-control" placeholder="Briefly describe your environment, workload size, or specific requirements..."></textarea>
                 </div>
 
+                <!-- Anti-spam honeypot: hidden from people, bots fill it in -->
+                <div class="hp-field" aria-hidden="true">
+                  <label for="contactBotcheck">Leave this field empty</label>
+                  <input type="text" id="contactBotcheck" name="botcheck" tabindex="-1" autocomplete="off">
+                </div>
+
                 <div class="form-group form-consent">
                   <label class="consent-label" for="contactConsent">
                     <input type="checkbox" id="contactConsent" name="privacy_consent" value="Agreed" required>

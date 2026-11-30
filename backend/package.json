@@ -1,0 +1,17 @@
+{
+  "name": "jsr-inquiry-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contact form backend for jsrnetsol.com: stores inquiries and consent in SQLite, emails the team via SMTP.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/index.js",
+    "export": "node src/export-csv.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "nodemailer": "6.9.16"
+  }
+}

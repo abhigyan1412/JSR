@@ -1,0 +1,30 @@
+[Unit]
+Description=JSR NetSol contact form backend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=jsrinquiry
+Group=jsrinquiry
+WorkingDirectory=/opt/jsr-inquiry
+EnvironmentFile=/etc/jsr-inquiry/env
+ExecStart=/usr/bin/node src/index.js
+Restart=on-failure
+RestartSec=5
+
+# Hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+ReadWritePaths=/var/lib/jsr-inquiry
+
+[Install]
+WantedBy=multi-user.target

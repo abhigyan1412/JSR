@@ -1,5 +1,9 @@
 /* Main Interactions & Enhancements for JSR NetSol Website */
 
+// Contact form backend. Set to "https://api.jsrnetsol.com/inquiry" once the
+// Oracle Cloud server is live (see backend/DEPLOY.md). Empty = use Web3Forms.
+const INQUIRY_ENDPOINT = "";
+
 document.addEventListener('DOMContentLoaded', () => {
   // Initialize standard features
   initStickyHeader();
@@ -152,26 +156,39 @@ function initContactFormValidation() {
       submitBtn.disabled = true;
       submitBtn.innerHTML = 'Sending...';
 
-      // 2. Prepare form data & add Web3Forms configuration
+      // 2. Send to our own backend once INQUIRY_ENDPOINT is set; until then, Web3Forms.
       const formData = new FormData(form);
-      formData.append("access_key", "d821bd03-3b06-4828-b18b-5adcfe8849d7");
-      formData.append("subject", "New Consultation Request - JSR NetSol");
-      formData.append("from_name", "JSR NetSol Website");
+      let request;
+      if (INQUIRY_ENDPOINT) {
+        request = fetch(INQUIRY_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(Object.fromEntries(formData))
+        });
+      } else {
+        formData.append("access_key", "d821bd03-3b06-4828-b18b-5adcfe8849d7");
+        formData.append("subject", "New Consultation Request - JSR NetSol");
+        formData.append("from_name", "JSR NetSol Website");
+        request = fetch("https://api.web3forms.com/submit", { method: "POST", body: formData });
+      }
 
-      // 3. Post to Web3Forms API
-      fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        body: formData
-      })
+      // 3. Handle the response
+      request
       .then(async (response) => {
         const result = await response.json();
-        if (response.status === 200) {
+        if (response.ok && result.success !== false && result.ok !== false) {
           // Hide form and show success state
           form.style.display = 'none';
           successState.style.display = 'block';
           successState.scrollIntoView({ behavior: 'smooth', block: 'center' });
         } else {
-          alert(result.message || "Something went wrong. Please try again.");
+          if (result.errors) {
+            Object.entries(result.errors).forEach(([name, msg]) => {
+              const field = form.querySelector(`[name="${name}"]`);
+              if (field) setError(field, msg);
+            });
+          }
+          alert(result.message || "Something went wrong. Please try again, or call +91-9810078410.");
         }
       })
       .catch(error => {

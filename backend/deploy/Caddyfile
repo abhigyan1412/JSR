@@ -1,0 +1,31 @@
+# /etc/caddy/Caddyfile — HTTPS certificate is obtained and renewed automatically.
+api.jsrnetsol.com {
+	encode gzip
+
+	# Only the form endpoint and health check are exposed.
+	@app path /inquiry /health
+	handle @app {
+		reverse_proxy 127.0.0.1:3000
+	}
+	handle {
+		respond "Not found" 404
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "no-referrer"
+		-Server
+	}
+
+	request_body {
+		max_size 32KB
+	}
+
+	log {
+		output file /var/log/caddy/api.log {
+			roll_size 10MiB
+			roll_keep 10
+		}
+	}
+}
