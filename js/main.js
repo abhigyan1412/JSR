@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileNavigation();
   initActiveNavHighlight();
   initContactFormValidation();
+  initInterestPreselect();
 });
 
 /**
@@ -41,6 +42,7 @@ function initMobileNavigation() {
   const toggleMenu = () => {
     const isOpen = toggleBtn.classList.toggle('open');
     mobileMenu.classList.toggle('open', isOpen);
+    setMenuA11y(isOpen);
     
     // Prevent background scrolling when menu is open
     if (isOpen) {
@@ -50,14 +52,21 @@ function initMobileNavigation() {
     }
   };
 
+  function setMenuA11y(isOpen) {
+    toggleBtn.setAttribute('aria-expanded', String(isOpen));
+    mobileMenu.setAttribute('aria-hidden', String(!isOpen));
+    mobileMenu.inert = !isOpen;
+  }
+
   toggleBtn.addEventListener('click', toggleMenu);
 
   // Close menu when clicking link in mobile view
-  const mobileLinks = mobileMenu.querySelectorAll('.nav-link');
+  const mobileLinks = mobileMenu.querySelectorAll('a');
   mobileLinks.forEach(link => {
     link.addEventListener('click', () => {
       toggleBtn.classList.remove('open');
       mobileMenu.classList.remove('open');
+      setMenuA11y(false);
       body.style.overflow = '';
     });
   });
@@ -102,7 +111,7 @@ function initContactFormValidation() {
     
     // Reset previous errors
     let isValid = true;
-    const inputs = form.querySelectorAll('.form-control');
+    const inputs = form.querySelectorAll('.form-control, input[type="checkbox"]');
     inputs.forEach(input => {
       input.classList.remove('error');
       const errorMsg = input.parentNode.querySelector('.error-message');
@@ -112,7 +121,12 @@ function initContactFormValidation() {
     // Validate inputs
     const requiredInputs = form.querySelectorAll('[required]');
     requiredInputs.forEach(input => {
-      if (!input.value.trim()) {
+      if (input.type === 'checkbox') {
+        if (!input.checked) {
+          setError(input, 'Please accept the Privacy Policy to continue.');
+          isValid = false;
+        }
+      } else if (!input.value.trim()) {
         setError(input, 'This field is required.');
         isValid = false;
       } else if (input.type === 'email') {
@@ -179,4 +193,16 @@ function initContactFormValidation() {
     errorEl.innerText = message;
     parent.appendChild(errorEl);
   }
+}
+
+/**
+ * Pre-select the contact form Interest Area from ?interest=<slug>
+ */
+function initInterestPreselect() {
+  const select = document.getElementById('contactInterest');
+  if (!select) return;
+  const slug = new URLSearchParams(window.location.search).get('interest');
+  if (!slug) return;
+  const option = Array.from(select.options).find(o => o.value === slug);
+  if (option) select.value = slug;
 }

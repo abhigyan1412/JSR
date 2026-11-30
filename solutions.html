@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Custom enterprise IT infrastructure solutions including campus networking, cybersecurity system integration, and backup & disaster recovery (BCDR) solutions.">
   <title>IT Infrastructure & Cybersecurity Solutions | JSR NetSol</title>
+  <link rel="canonical" href="https://jsrnetsol.com/solutions.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JSR NetSol">
+  <meta property="og:title" content="IT Infrastructure & Cybersecurity Solutions | JSR NetSol">
+  <meta property="og:description" content="Custom enterprise IT infrastructure solutions including campus networking, cybersecurity system integration, and backup & disaster recovery (BCDR) solutions.">
+  <meta property="og:url" content="https://jsrnetsol.com/solutions.html">
+  <meta property="og:image" content="https://jsrnetsol.com/assets/logos/jsr.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IT Infrastructure & Cybersecurity Solutions | JSR NetSol">
+  <meta name="twitter:description" content="Custom enterprise IT infrastructure solutions including campus networking, cybersecurity system integration, and backup & disaster recovery (BCDR) solutions.">
+  <meta name="twitter:image" content="https://jsrnetsol.com/assets/logos/jsr.png">
   <link rel="icon" type="image/png" href="assets/logos/jsr.png">
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/layout.css">
@@ -31,14 +42,14 @@
         </ul>
       </nav>
 
-      <button class="mobile-nav-toggle" aria-label="Toggle navigation menu">
+      <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-controls="mobile-menu" aria-expanded="false">
         <span class="hamburger"></span>
       </button>
     </div>
   </header>
 
   <!-- Mobile Navigation Dropdown Menu -->
-  <div class="mobile-menu" aria-label="Mobile Navigation">
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation" aria-hidden="true" inert>
     <ul class="nav-list">
       <li><a href="index.html" class="nav-link">Home</a></li>
       <li><a href="about.html" class="nav-link">About Us</a></li>
@@ -47,7 +58,7 @@
       <li><a href="customers.html" class="nav-link">Customers</a></li>
       <li><a href="contact.html" class="btn btn-orange">Get in Touch</a></li>
     </ul>
-  </div>
+  </nav>
 
   <main>
     <!-- Solutions Header Section -->
@@ -75,7 +86,7 @@
         <div class="grid grid-3">
           
           <!-- Solution 1: Data Center -->
-          <div class="card stack">
+          <div class="card stack solution-card" id="data-center">
             <div class="card-icon">
               <!-- Data Center / Server Rack SVG -->
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
@@ -107,10 +118,11 @@
                 <span class="checklist-desc">Physical Security</span>
               </li>
             </ul>
+            <a href="contact.html?interest=data-center" class="solution-cta text-primary">Discuss Data Center Infrastructure &rarr;</a>
           </div>
 
           <!-- Solution 2: Enterprise Networking -->
-          <div class="card stack">
+          <div class="card stack solution-card" id="networking">
             <div class="card-icon">
               <!-- Network Nodes SVG -->
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
@@ -142,10 +154,11 @@
                 <span class="checklist-desc">Network Assessment & Design</span>
               </li>
             </ul>
+            <a href="contact.html?interest=networking" class="solution-cta text-primary">Discuss Enterprise Networking &rarr;</a>
           </div>
 
           <!-- Solution 3: Cybersecurity -->
-          <div class="card stack">
+          <div class="card stack solution-card" id="cybersecurity">
             <div class="card-icon">
               <!-- Cyber Shield SVG -->
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
@@ -177,10 +190,11 @@
                 <span class="checklist-desc">Zero Trust Architecture</span>
               </li>
             </ul>
+            <a href="contact.html?interest=cybersecurity" class="solution-cta text-primary">Discuss Cybersecurity Solutions &rarr;</a>
           </div>
 
           <!-- Solution 4: Compute Platforms -->
-          <div class="card stack">
+          <div class="card stack solution-card" id="compute">
             <div class="card-icon">
               <!-- CPU SVG -->
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="15" x2="23" y2="15"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="15" x2="4" y2="15"></line></svg>
@@ -212,10 +226,11 @@
                 <span class="checklist-desc">BoM & Procurement</span>
               </li>
             </ul>
+            <a href="contact.html?interest=compute" class="solution-cta text-primary">Discuss Servers & Compute Platforms &rarr;</a>
           </div>
 
           <!-- Solution 5: Storage Solutions -->
-          <div class="card stack">
+          <div class="card stack solution-card" id="storage">
             <div class="card-icon">
               <!-- Hard Drive / Database SVG -->
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" r="9" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
@@ -247,10 +262,11 @@
                 <span class="checklist-desc">Storage Replication & HA</span>
               </li>
             </ul>
+            <a href="contact.html?interest=storage" class="solution-cta text-primary">Discuss Enterprise Storage Solutions &rarr;</a>
           </div>
 
           <!-- Solution 6: Virtualization -->
-          <div class="card stack">
+          <div class="card stack solution-card" id="virtualization-cloud">
             <div class="card-icon">
               <!-- Boxes SVG -->
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="21 8 21 21 3 21 3 8"></polyline><rect x="1" y="3" width="22" height="5"></rect><line x1="10" y1="12" x2="14" y2="12"></line></svg>
@@ -282,10 +298,11 @@
                 <span class="checklist-desc">VDI & Desktop Virtualisation</span>
               </li>
             </ul>
+            <a href="contact.html?interest=virtualization-cloud" class="solution-cta text-primary">Discuss Virtualization & Cloud Platforms &rarr;</a>
           </div>
 
           <!-- Solution 7: BCDR -->
-          <div class="card stack">
+          <div class="card stack solution-card" id="backup-dr">
             <div class="card-icon">
               <!-- Hard Drive / Backup Arrow SVG -->
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path></svg>
@@ -317,10 +334,11 @@
                 <span class="checklist-desc">Ransomware Recovery</span>
               </li>
             </ul>
+            <a href="contact.html?interest=backup-dr" class="solution-cta text-primary">Discuss Backup & Disaster Recovery &rarr;</a>
           </div>
 
           <!-- Solution 8: Wireless & Mobility -->
-          <div class="card stack">
+          <div class="card stack solution-card" id="wireless-mobility">
             <div class="card-icon">
               <!-- Wifi SVG -->
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"></path></svg>
@@ -348,10 +366,11 @@
                 <span class="checklist-desc">Location Services & RTLS</span>
               </li>
             </ul>
+            <a href="contact.html?interest=wireless-mobility" class="solution-cta text-primary">Discuss Wireless & Mobility &rarr;</a>
           </div>
 
           <!-- Solution 9: Edge & SASE -->
-          <div class="card stack">
+          <div class="card stack solution-card" id="secure-access">
             <div class="card-icon">
               <!-- Lock / Security Line SVG -->
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
@@ -383,6 +402,7 @@
                 <span class="checklist-desc">Privileged Access Management</span>
               </li>
             </ul>
+            <a href="contact.html?interest=secure-access" class="solution-cta text-primary">Discuss Secure Access & Edge Solutions &rarr;</a>
           </div>
 
         </div>
@@ -405,7 +425,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-col stack">
-        <a href="index.html" class="logo">
+        <a href="index.html" class="logo" aria-label="JSR NetSol Home">
           <img src="assets/logos/jsr.png" alt="JSR NetSol Logo" class="logo-img">
           <span class="logo-text" style="color: var(--color-text-dark-primary);">JSR <span style="color: var(--color-secondary);">NetSol</span></span>
         </a>
@@ -424,16 +444,22 @@
           <li><a href="customers.html" class="footer-link">Customers</a></li>
           <li><a href="sunhillo.html" class="footer-link">Sunhillo Partner</a></li>
           <li><a href="contact.html" class="footer-link">Contact</a></li>
+          <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
         </ul>
       </div>
 
       <div class="footer-col stack">
         <h3>Key Solutions</h3>
         <ul class="footer-links">
-          <li><a href="solutions.html" class="footer-link">Data Center Design</a></li>
-          <li><a href="solutions.html" class="footer-link">Enterprise Networking</a></li>
-          <li><a href="solutions.html" class="footer-link">Cybersecurity Defense</a></li>
-          <li><a href="solutions.html" class="footer-link">Backup & Disaster Recovery</a></li>
+          <li><a href="solutions.html#data-center" class="footer-link">Data Center Infrastructure</a></li>
+          <li><a href="solutions.html#networking" class="footer-link">Enterprise Networking</a></li>
+          <li><a href="solutions.html#cybersecurity" class="footer-link">Cybersecurity Solutions</a></li>
+          <li><a href="solutions.html#compute" class="footer-link">Servers & Compute Platforms</a></li>
+          <li><a href="solutions.html#storage" class="footer-link">Enterprise Storage Solutions</a></li>
+          <li><a href="solutions.html#virtualization-cloud" class="footer-link">Virtualization & Cloud Platforms</a></li>
+          <li><a href="solutions.html#backup-dr" class="footer-link">Backup & Disaster Recovery</a></li>
+          <li><a href="solutions.html#wireless-mobility" class="footer-link">Wireless & Mobility</a></li>
+          <li><a href="solutions.html#secure-access" class="footer-link">Secure Access & Edge Solutions</a></li>
         </ul>
       </div>
 
@@ -442,11 +468,11 @@
         <ul class="footer-contact-list">
           <li class="footer-contact-item">
             <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            <span>+91-9810078410</span>
+            <a href="tel:+919810078410" class="footer-link">+91-9810078410</a>
           </li>
           <li class="footer-contact-item">
             <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-            <span>sales@jsrnetsol.com</span>
+            <span><a href="mailto:sales@jsrnetsol.com" class="footer-link">sales@jsrnetsol.com</a><br><a href="mailto:support@jsrnetsol.com" class="footer-link">support@jsrnetsol.com</a></span>
           </li>
           <li class="footer-contact-item">
             <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
