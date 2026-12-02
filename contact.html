@@ -17,9 +17,9 @@
   <meta name="twitter:description" content="Get in touch with JSR NetSol's Nehru Place office. Talk to our Dell enterprise partner and Arista network integrator teams for sales and support.">
   <meta name="twitter:image" content="https://jsrnetsol.com/assets/logos/jsr.png">
   <link rel="icon" type="image/png" href="assets/logos/jsr.png">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/variables.css?v=20261204">
+  <link rel="stylesheet" href="css/layout.css?v=20261204">
+  <link rel="stylesheet" href="css/components.css?v=20261204">
   
   <!-- Schema Markup -->
   <script type="application/ld+json">
@@ -27,7 +27,9 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://jsrnetsol.com/#organization",
     "name": "JSR NetSol Private Limited",
+    "legalName": "JSR NetSol Private Limited",
     "url": "https://jsrnetsol.com/",
     "logo": "https://jsrnetsol.com/assets/logos/jsr.png",
     "contactPoint": [
@@ -46,14 +48,26 @@
         "areaServed": "IN"
       }
     ],
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "M1-M2, Modi Towers, Nehru Place",
-      "addressLocality": "New Delhi",
-      "addressRegion": "Delhi",
-      "postalCode": "110019",
-      "addressCountry": "IN"
-    },
+    "address": [
+      {
+        "@type": "PostalAddress",
+        "name": "Head Office",
+        "streetAddress": "M1-M2, Modi Towers, Nehru Place",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "postalCode": "110019",
+        "addressCountry": "IN"
+      },
+      {
+        "@type": "PostalAddress",
+        "name": "Registered Office",
+        "streetAddress": "Flat No. 611, Hemkunt Chamber, 89 Nehru Place",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "postalCode": "110019",
+        "addressCountry": "IN"
+      }
+    ],
     "description": "JSR NetSol Pvt. Ltd. is a cybersecurity system integrator and enterprise IT infrastructure solutions partner delivering managed IT services across India.",
     "knowsAbout": [
       "Enterprise IT infrastructure solutions",
@@ -342,11 +356,11 @@
       <nav class="nav-menu" aria-label="Main Navigation">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="about.html" class="nav-link">About Us</a></li>
           <li><a href="services.html" class="nav-link">Services</a></li>
           <li><a href="solutions.html" class="nav-link">Solutions</a></li>
           <li><a href="customers.html" class="nav-link">Customers</a></li>
-          <li><a href="contact.html" class="btn btn-orange btn-sm">Get in Touch</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="btn btn-orange btn-sm">Contact Us</a></li>
         </ul>
       </nav>
 
@@ -360,11 +374,11 @@
   <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation" aria-hidden="true" inert>
     <ul class="nav-list">
       <li><a href="index.html" class="nav-link">Home</a></li>
-      <li><a href="about.html" class="nav-link">About Us</a></li>
       <li><a href="services.html" class="nav-link">Services</a></li>
       <li><a href="solutions.html" class="nav-link">Solutions</a></li>
       <li><a href="customers.html" class="nav-link">Customers</a></li>
-      <li><a href="contact.html" class="btn btn-orange">Get in Touch</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="btn btn-orange">Contact Us</a></li>
     </ul>
   </nav>
 
@@ -545,12 +559,12 @@
         <h3>Quick Links</h3>
         <ul class="footer-links">
           <li><a href="index.html" class="footer-link">Home</a></li>
-          <li><a href="about.html" class="footer-link">About Us</a></li>
           <li><a href="services.html" class="footer-link">Services</a></li>
           <li><a href="solutions.html" class="footer-link">Solutions</a></li>
           <li><a href="customers.html" class="footer-link">Customers</a></li>
+          <li><a href="about.html" class="footer-link">About Us</a></li>
           <li><a href="sunhillo.html" class="footer-link">Sunhillo Partner</a></li>
-          <li><a href="contact.html" class="footer-link">Contact</a></li>
+          <li><a href="contact.html" class="footer-link">Contact Us</a></li>
           <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
         </ul>
       </div>
@@ -583,7 +597,7 @@
           </li>
           <li class="footer-contact-item">
             <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            <span>Nehru Place, New Delhi, India</span>
+            <span>M1-M2, Modi Towers, Nehru Place, New Delhi 110019, India</span>
           </li>
         </ul>
       </div>
@@ -594,6 +608,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=20261204"></script>
 </body>
 </html>

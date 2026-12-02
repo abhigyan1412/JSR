@@ -301,3 +301,44 @@ function initInterestPreselect() {
   show(0, false);
   updatePlayState();
 })();
+
+/* ==========================================================================
+   Partner Tabs — WAI-ARIA tabs pattern (automatic activation).
+   Without JS, the tablist stays hidden and every panel is shown with a title.
+   ========================================================================== */
+document.querySelectorAll('[data-partner-tabs]').forEach((root) => {
+  const tablist = root.querySelector('[role="tablist"]');
+  const tabs = Array.from(root.querySelectorAll('[role="tab"]'));
+  const panels = tabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls')));
+  if (!tablist || !tabs.length || panels.some((p) => !p)) return;
+
+  function select(i, moveFocus) {
+    tabs.forEach((tab, n) => {
+      const active = n === i;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      panels[n].hidden = !active;
+    });
+    if (moveFocus) tabs[i].focus();
+  }
+
+  tabs.forEach((tab, n) => tab.addEventListener('click', () => select(n, false)));
+
+  tablist.addEventListener('keydown', (e) => {
+    const current = tabs.indexOf(document.activeElement);
+    if (current === -1) return;
+    let next = null;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (current + 1) % tabs.length;
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (current - 1 + tabs.length) % tabs.length;
+    else if (e.key === 'Home') next = 0;
+    else if (e.key === 'End') next = tabs.length - 1;
+    if (next === null) return;
+    e.preventDefault();
+    select(next, true);
+  });
+
+  tablist.hidden = false;
+  root.classList.add('is-enhanced');
+  const initial = tabs.findIndex((t) => t.getAttribute('aria-selected') === 'true');
+  select(initial === -1 ? 0 : initial, false);
+});

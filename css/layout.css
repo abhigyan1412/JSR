@@ -74,13 +74,13 @@ img {
 
 /* 2. Section - Standard vertical spacing block */
 .section {
-  padding-top: var(--space-16);
-  padding-bottom: var(--space-16);
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
 }
 @media (min-width: 768px) {
   .section {
-    padding-top: var(--space-24);
-    padding-bottom: var(--space-24);
+    padding-top: var(--space-16);
+    padding-bottom: var(--space-16);
   }
 }
 
@@ -209,8 +209,8 @@ img {
 
 /* Subpage Header Layout */
 .page-header {
-  padding-top: 140px;
-  padding-bottom: var(--space-12);
+  padding-top: 112px;
+  padding-bottom: var(--space-8);
   background-color: var(--color-light-surface);
   border-bottom: 1px solid var(--border-light);
 }

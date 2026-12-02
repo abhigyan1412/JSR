@@ -364,7 +364,7 @@
    Section Headers
    ========================================================================== */
 .section-header {
-  margin-bottom: var(--space-12);
+  margin-bottom: var(--space-8);
   max-width: 720px;
 }
 
@@ -426,7 +426,7 @@
   background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
   border: 1px solid rgba(37, 99, 235, 0.18);
   border-radius: var(--radius-lg);
-  padding: var(--space-8);
+  padding: var(--space-6);
   box-shadow: 0 4px 20px -2px rgba(37, 99, 235, 0.08), 0 2px 6px -1px rgba(0, 0, 0, 0.04);
   transition: all var(--transition-normal);
   position: relative;
@@ -453,15 +453,15 @@
 
 /* Card Icons - Permanently Colorful in Rest State */
 .card-icon {
-  width: 54px;
-  height: 54px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-md);
   background: linear-gradient(135deg, var(--color-primary) 0%, #3b82f6 100%);
   color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--space-2);
   box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
   transition: all var(--transition-normal);
 }
@@ -956,15 +956,15 @@ textarea.form-control {
   background-color: var(--color-dark-bg);
   color: var(--color-text-dark-primary);
   border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding-top: var(--space-16);
+  padding-top: var(--space-12);
   padding-bottom: var(--space-8);
 }
 
 .footer-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: var(--space-12);
-  margin-bottom: var(--space-12);
+  gap: var(--space-8);
+  margin-bottom: var(--space-8);
 }
 
 @media (min-width: 576px) {
@@ -1062,7 +1062,7 @@ textarea.form-control {
 .cta-banner {
   background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-dark-bg) 100%);
   border-radius: var(--radius-xl);
-  padding: var(--space-12) var(--space-8);
+  padding: var(--space-8);
   color: #ffffff;
   position: relative;
   overflow: hidden;
@@ -1598,4 +1598,475 @@ textarea.form-control {
 }
 .hero-slide.is-active {
   transition: opacity 0.4s ease-in 0.2s, visibility 0s;
+}
+
+/* ==========================================================================
+   Homepage v4.1 — Trust Strip, Solutions Tiles, Partner Tabs, Client Proof
+   ========================================================================== */
+
+/* Certification trust strip (directly below hero) */
+.trust-strip {
+  background-color: var(--color-dark-surface);
+  border-top: 1px solid var(--border-dark);
+  border-bottom: 1px solid var(--border-dark);
+  padding: var(--space-6) 0;
+}
+
+.trust-badges {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: var(--radius-full);
+  background-color: rgba(255, 255, 255, 0.04);
+  color: var(--color-text-dark-primary);
+  font-family: var(--font-heading);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.trust-badge svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--color-secondary);
+}
+
+/* Metrics bar: tighter vertical rhythm than a full section */
+.metrics-bar {
+  padding-top: var(--space-12);
+  padding-bottom: var(--space-12);
+}
+
+/* Clickable solution tiles */
+.solution-tile {
+  display: flex;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+}
+
+.solution-tile .card-text {
+  flex-grow: 1;
+}
+
+.solution-tile-link {
+  margin-top: var(--space-4);
+  font-family: var(--font-heading);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.solution-tile:hover .solution-tile-link,
+.distributor-card:hover .solution-tile-link {
+  color: var(--color-accent-orange);
+}
+
+.solution-tile:focus-visible,
+.distributor-card:focus-visible,
+.partner-tab:focus-visible,
+.partner-panel:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* Partner ecosystem */
+.partner-row-title {
+  font-size: var(--fs-lg);
+  text-align: center;
+  margin: var(--space-8) 0 var(--space-6);
+  color: var(--color-text-light-primary);
+}
+
+.distributor-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .distributor-cards { grid-template-columns: repeat(3, 1fr); }
+}
+
+.distributor-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-6);
+  background-color: var(--color-light-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  color: inherit;
+  text-decoration: none;
+  transition: all var(--transition-normal);
+}
+
+a.distributor-card:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+.distributor-logo {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: var(--space-2);
+}
+
+.distributor-logo .oem-logo {
+  max-height: 60px;
+  max-width: 70%;
+}
+
+.distributor-name {
+  font-size: var(--fs-xl);
+  margin: 0;
+}
+
+.distributor-desc {
+  font-size: var(--fs-sm);
+  color: var(--color-text-light-secondary);
+  margin: 0;
+}
+
+.partner-tabs [hidden] {
+  display: none !important;
+}
+
+.partner-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.partner-tab {
+  font-family: var(--font-heading);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-light);
+  background-color: var(--color-light-card);
+  color: var(--color-text-light-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.partner-tab:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.partner-tab[aria-selected="true"] {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.partner-panel + .partner-panel {
+  margin-top: var(--space-8);
+}
+
+.partner-panel-title {
+  font-size: var(--fs-base);
+  text-align: center;
+  margin-bottom: var(--space-4);
+}
+
+/* When JS enhances the tabs, panel titles are redundant with the tab labels */
+.partner-tabs.is-enhanced .partner-panel-title {
+  display: none;
+}
+
+.partner-tabs.is-enhanced .partner-panel + .partner-panel {
+  margin-top: 0;
+}
+
+.partner-tabs .oem-item {
+  background-color: #ffffff;
+}
+
+/* Client proof */
+.customer-grid-featured {
+  gap: var(--space-4);
+}
+
+.customer-grid-featured .customer-card {
+  flex: 0 1 100%;
+  max-width: 100%;
+  padding: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .customer-grid-featured .customer-card {
+    flex: 0 1 calc(33.333% - var(--space-4));
+    max-width: calc(33.333% - var(--space-4));
+  }
+}
+
+.customer-grid-featured .customer-logo-box {
+  height: 64px;
+}
+
+.customer-grid-featured .customer-logo-img {
+  max-height: 44px;
+}
+
+.customer-grid-featured .customer-badge {
+  font-size: 10px;
+}
+
+.customer-grid-featured .customer-title {
+  font-size: var(--fs-base);
+}
+
+.customer-grid-featured .customer-desc {
+  font-size: var(--fs-sm);
+}
+
+.sector-strip {
+  list-style: none;
+  margin: var(--space-8) 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.sector-strip li {
+  padding: var(--space-1) var(--space-4);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-full);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-light-secondary);
+  background-color: var(--color-light-surface);
+}
+
+/* ==========================================================================
+   Compact layout — reduces scroll length site-wide (v4.1)
+   ========================================================================== */
+
+/* Hero: leave room for the trust strip in the first desktop viewport;
+   size to content on smaller screens instead of forcing a full screen. */
+.hero-carousel {
+  min-height: calc(100svh - 88px);
+}
+@media (max-width: 991px) {
+  .hero-carousel {
+    min-height: 0;
+    padding-bottom: var(--space-8);
+  }
+}
+
+/* Metrics bar */
+.metrics-bar {
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-8);
+}
+.metrics-bar .metric-card {
+  padding: var(--space-3);
+}
+.metrics-bar .metric-value {
+  font-size: clamp(var(--fs-3xl), 5vw, var(--fs-5xl));
+}
+.metrics-bar .grid-4 {
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2);
+}
+@media (min-width: 768px) {
+  .metrics-bar .grid-4 { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Partner section headings */
+.partner-row-title {
+  margin: var(--space-6) 0 var(--space-4);
+}
+.partner-row-title:first-of-type {
+  margin-top: 0;
+}
+
+/* Checklists (solutions.html) go two-up once there is room */
+@media (min-width: 480px) and (max-width: 767px) {
+  .checklist {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-2) var(--space-4);
+  }
+}
+
+@media (max-width: 767px) {
+  .section-header { margin-bottom: var(--space-6); }
+  .section-desc { font-size: var(--fs-base); }
+  .grid { gap: var(--space-4); }
+  .card { padding: var(--space-5, 1.25rem); }
+
+  /* Compact cards: icon sits beside the title instead of above it */
+  .card.stack {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    column-gap: var(--space-3);
+    align-items: start;
+  }
+  .card.stack > * { grid-column: 1 / -1; }
+  .card.stack > .card-icon {
+    grid-column: 1;
+    grid-row: 1;
+    width: 40px;
+    height: 40px;
+    margin: 0;
+  }
+  .card.stack > .card-icon svg { width: 20px; height: 20px; }
+  .card.stack > .card-icon + * {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+    margin: 0;
+  }
+  .card.stack > * + * { margin-top: var(--space-3); }
+  .card.stack > .card-icon + * + * { margin-top: var(--space-3); }
+
+  /* Trust strip: one swipeable row instead of a tall wrapped block */
+  .trust-strip { padding: var(--space-4) 0; }
+  .trust-badges {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .trust-badges::-webkit-scrollbar { display: none; }
+  .trust-badge { scroll-snap-align: start; }
+
+  /* Distributor cards */
+  .distributor-card { padding: var(--space-4); }
+  .distributor-logo { height: 48px; }
+  .distributor-logo .oem-logo { max-height: 40px; }
+
+  /* CTA banner */
+  .cta-banner { padding: var(--space-6); }
+  .cta-banner p { font-size: var(--fs-base); margin-bottom: var(--space-6); }
+}
+
+/* Customer cards: two per row even on phones */
+@media (max-width: 479px) {
+  .customer-card {
+    flex: 0 1 calc(50% - var(--space-3));
+    max-width: calc(50% - var(--space-3));
+  }
+}
+@media (max-width: 767px) {
+  .customer-grid-featured .customer-card {
+    flex: 0 1 100%;
+    max-width: 100%;
+    padding: var(--space-4);
+  }
+  .customer-grid-featured .customer-logo-box { height: 48px; }
+}
+
+/* Footer: link columns side by side below desktop */
+@media (max-width: 991px) {
+  .site-footer { padding-top: var(--space-8); }
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6) var(--space-4);
+  }
+  .footer-grid > .footer-col:first-child,
+  .footer-grid > .footer-col:last-child {
+    grid-column: 1 / -1;
+  }
+  .footer-col h3 { margin-bottom: var(--space-4); }
+  .footer-links { gap: var(--space-2); }
+  .footer-bottom { padding-top: var(--space-4); }
+}
+@media (max-width: 575px) {
+  .footer-grid > .footer-col:first-child p { display: none; }
+}
+
+/* Sunhillo product tabs: per-panel heading + intro stay visible */
+.partner-panel-heading {
+  font-size: var(--fs-xl);
+  text-align: center;
+  margin-bottom: var(--space-2);
+}
+.partner-panel-desc {
+  text-align: center;
+  color: var(--color-text-light-secondary);
+  max-width: 720px;
+  margin: 0 auto var(--space-6);
+}
+#products .partner-panel { scroll-margin-top: 96px; }
+
+/* --- Round 2 compaction --- */
+
+/* CTA banner section directly follows another white section: drop the doubled gap */
+.section:has(> .container > .cta-banner) { padding-top: 0; }
+
+@media (max-width: 767px) {
+  /* Whole tile is the link; the trailing "Explore ..." line is redundant on phones */
+  .solution-tile .solution-tile-link { display: none; }
+
+  /* Distributor cards: logo beside the name */
+  .distributor-card {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    column-gap: var(--space-4);
+    align-items: center;
+  }
+  .distributor-card > * { grid-column: 1 / -1; }
+  .distributor-card > .distributor-logo { grid-column: 1; grid-row: 1; margin: 0; justify-content: center; }
+  .distributor-card > .distributor-name { grid-column: 2; grid-row: 1; }
+  .distributor-logo .oem-logo { max-width: 100%; }
+
+  /* Homepage proof cards: one swipeable row */
+  .customer-grid-featured {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding-bottom: var(--space-2);
+  }
+  .customer-grid-featured::-webkit-scrollbar { display: none; }
+  .customer-grid-featured .customer-card {
+    flex: 0 0 82%;
+    max-width: 82%;
+    scroll-snap-align: start;
+  }
+
+  /* Customers grid: tighter type inside the two-up cards */
+  .customer-grid { gap: var(--space-2); }
+  .customer-card { padding: var(--space-2); gap: var(--space-1); }
+  .customer-logo-box { height: 34px; }
+  .customer-logo-img { max-height: 24px; }
+  .customer-title { font-size: 13px; }
+  .customer-desc { font-size: 11px; }
+  .customer-grid-featured .customer-card { padding: var(--space-4); gap: var(--space-2); }
+
+  /* Solutions page checklists */
+  .checklist { gap: var(--space-2); }
+  .checklist-item { gap: var(--space-2); }
 }
