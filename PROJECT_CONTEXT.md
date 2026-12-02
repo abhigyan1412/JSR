@@ -53,6 +53,7 @@ The homepage displays the OEM logos in this specific order:
 15. Veeam
 16. Forcepoint
 17. AWS
+18. Extreme Networks
 
 ## Enterprise Customers & Case Profiles
 The website highlights case profiles of actual deployments for leading teams in India across five key industries:
