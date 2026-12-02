@@ -1377,3 +1377,225 @@ textarea.form-control {
 
 /* Honeypot field: off-screen, not display:none (some bots skip hidden inputs) */
 .hp-field { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+
+/* ==========================================================================
+   Hero Carousel
+   All slides share one grid cell, so the hero is always as tall as its
+   tallest slide: no layout shift when slides change.
+   ========================================================================== */
+.hero-slides {
+  display: grid;
+  touch-action: pan-y;
+}
+
+.hero-slide {
+  grid-area: 1 / 1;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease, visibility 0s linear 0.6s;
+}
+
+.hero-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 0.6s ease, transform 0.6s ease, visibility 0s;
+}
+
+.hero-carousel h2.hero-title {
+  font-size: clamp(var(--fs-3xl), 6vw, var(--fs-5xl));
+  line-height: var(--lh-tight);
+}
+
+.hero-svg-static { animation: none; }
+.hero-slide.is-active .hero-svg { animation-play-state: running; }
+
+.hero-svg-label {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  fill: var(--color-text-dark-muted);
+}
+
+.hero-svg-label-strong { fill: var(--color-text-dark-primary); }
+
+.hero-flow { animation: hero-flow 1.6s linear infinite; }
+@keyframes hero-flow { to { stroke-dashoffset: -20; } }
+
+.hero-figure {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  max-width: 420px;
+}
+
+.hero-figure .hero-svg { max-width: none; }
+
+.hero-figure-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--border-dark);
+  border-radius: 999px;
+  background: rgba(17, 24, 39, 0.85);
+  font-size: var(--fs-xs);
+  color: var(--color-text-dark-secondary);
+}
+
+.hero-figure-badge img {
+  height: 18px;
+  width: auto;
+  background: #fff;
+  border-radius: 4px;
+  padding: 2px 4px;
+}
+
+/* Controls */
+.hero-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-12);
+}
+
+.hero-arrow {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: var(--color-text-dark-primary);
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.hero-arrow:hover {
+  border-color: var(--color-secondary);
+  color: var(--color-secondary);
+  background-color: rgba(6, 182, 212, 0.08);
+}
+
+.hero-arrow:focus-visible,
+.hero-dot:focus-visible {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 3px;
+}
+
+.hero-dots {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+  max-width: 640px;
+}
+
+.hero-dot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 44px;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-dark-muted);
+  font: 600 var(--fs-xs) / 1.2 var(--font-body);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: left;
+  cursor: pointer;
+}
+
+.hero-dot:hover,
+.hero-dot.is-active { color: var(--color-text-dark-primary); }
+
+.hero-dot-bar {
+  display: block;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.15);
+  overflow: hidden;
+}
+
+.hero-dot-fill {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+}
+
+.hero-dot.is-active .hero-dot-fill { width: 100%; }
+
+.hero-carousel.is-playing .hero-dot.is-active .hero-dot-fill {
+  width: 0;
+  animation: hero-progress var(--hero-interval, 3s) linear forwards;
+}
+
+.hero-carousel.is-paused .hero-dot.is-active .hero-dot-fill {
+  animation-play-state: paused;
+}
+
+@keyframes hero-progress { from { width: 0; } to { width: 100%; } }
+
+@media (max-width: 575px) {
+  .hero-dot-label { display: none; }
+  .hero-controls { margin-top: var(--space-8); gap: var(--space-3); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide,
+  .hero-slide.is-active { transition: none; transform: none; }
+  .hero-flow,
+  .hero-carousel .hero-svg { animation: none; }
+}
+
+/* Hero carousel fills the full viewport height on every device */
+.hero-carousel {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 110px; /* clears the fixed header */
+  padding-bottom: var(--space-8);
+}
+
+.hero-carousel > .container { width: 100%; }
+
+/* Scale hero content with viewport height so the whole slide + controls fit in one screen */
+.hero-carousel .hero-title,
+.hero-carousel h2.hero-title {
+  font-size: clamp(1.5rem, min(5.5vw, 6.5vh), var(--fs-5xl));
+  margin-bottom: min(var(--space-6), 2.5vh);
+}
+.hero-carousel .hero-subtitle { margin-bottom: min(var(--space-4), 1.5vh); }
+.hero-carousel .hero-desc {
+  font-size: clamp(0.9rem, min(2.4vw, 2.3vh), var(--fs-lg));
+  margin-bottom: min(var(--space-8), 3vh);
+}
+.hero-carousel .stack-md > * + * { margin-top: min(var(--space-6), 2vh); }
+.hero-carousel .hero-svg { max-height: 58vh; }
+.hero-carousel .hero-layout { gap: min(var(--space-12), 4vh) var(--space-12); }
+.hero-carousel .hero-controls { margin-top: min(var(--space-12), 4vh); }
+.hero-carousel .btn { padding-block: min(0.9rem, 1.6vh); }
+.hero-carousel { padding-top: calc(90px + 2vh); padding-bottom: 3vh; }
+
+/* Calmer slide change: no sliding, and no overlap — old slide fades out
+   quickly, then the new one fades in, so text never double-exposes. */
+.hero-slide {
+  transform: none;
+  transition: opacity 0.2s ease-out, visibility 0s linear 0.2s;
+}
+.hero-slide.is-active {
+  transition: opacity 0.4s ease-in 0.2s, visibility 0s;
+}

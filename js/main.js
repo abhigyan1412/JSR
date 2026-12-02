@@ -223,3 +223,81 @@ function initInterestPreselect() {
   const option = Array.from(select.options).find(o => o.value === slug);
   if (option) select.value = slug;
 }
+
+/* ==========================================================================
+   Hero Carousel — dependency-free. Autoplay timing is driven by the active
+   dot's CSS progress animation, so pausing the animation pauses the timer.
+   ========================================================================== */
+(function () {
+  const root = document.querySelector('.hero-carousel');
+  if (!root) return;
+
+  const slides = Array.from(root.querySelectorAll('.hero-slide'));
+  const dots = Array.from(root.querySelectorAll('.hero-dot'));
+  const live = root.querySelector('.hero-slides');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let index = 0;
+  let hovered = false;
+  let focused = false;
+
+  function show(i, fromUser) {
+    index = (i + slides.length) % slides.length;
+    slides.forEach((slide, n) => {
+      const active = n === index;
+      slide.classList.toggle('is-active', active);
+      slide.setAttribute('aria-hidden', String(!active));
+      slide.inert = !active;
+    });
+    dots.forEach((dot, n) => {
+      dot.classList.toggle('is-active', n === index);
+      if (n === index) dot.setAttribute('aria-current', 'true');
+      else dot.removeAttribute('aria-current');
+    });
+    // Announce only user-driven changes; autoplay stays silent.
+    live.setAttribute('aria-live', fromUser ? 'polite' : 'off');
+  }
+
+  function updatePlayState() {
+    const autoplay = !reduceMotion.matches;
+    root.classList.toggle('is-playing', autoplay);
+    root.classList.toggle('is-paused', autoplay && (hovered || focused));
+  }
+
+  root.addEventListener('animationend', (e) => {
+    if (e.animationName === 'hero-progress') show(index + 1, false);
+  });
+
+  root.querySelector('.hero-prev').addEventListener('click', () => show(index - 1, true));
+  root.querySelector('.hero-next').addEventListener('click', () => show(index + 1, true));
+  dots.forEach((dot, n) => dot.addEventListener('click', () => show(n, true)));
+
+  root.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); show(index - 1, true); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); show(index + 1, true); }
+  });
+
+  root.addEventListener('mouseenter', () => { hovered = true; updatePlayState(); });
+  root.addEventListener('mouseleave', () => { hovered = false; updatePlayState(); });
+  root.addEventListener('focusin', () => { focused = true; updatePlayState(); });
+  root.addEventListener('focusout', (e) => {
+    if (!root.contains(e.relatedTarget)) { focused = false; updatePlayState(); }
+  });
+
+  // Touch swipe
+  let startX = 0, startY = 0, tracking = false;
+  live.addEventListener('touchstart', (e) => {
+    startX = e.touches[0].clientX; startY = e.touches[0].clientY; tracking = true;
+  }, { passive: true });
+  live.addEventListener('touchend', (e) => {
+    if (!tracking) return;
+    tracking = false;
+    const dx = e.changedTouches[0].clientX - startX;
+    const dy = e.changedTouches[0].clientY - startY;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(index + (dx < 0 ? 1 : -1), true);
+  }, { passive: true });
+
+  if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', updatePlayState);
+
+  show(0, false);
+  updatePlayState();
+})();
