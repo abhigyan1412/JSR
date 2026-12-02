@@ -43,6 +43,18 @@ function initMobileNavigation() {
 
   if (!toggleBtn || !mobileMenu) return;
 
+  // The mobile drawer ships empty in the HTML so crawlers see one set of
+  // header links; build it from the main navigation at runtime.
+  if (!mobileMenu.querySelector('a')) {
+    const mainList = document.querySelector('.nav-menu .nav-list');
+    if (mainList) {
+      const clone = mainList.cloneNode(true);
+      clone.querySelectorAll('.btn-sm').forEach(btn => btn.classList.remove('btn-sm'));
+      mobileMenu.appendChild(clone);
+    }
+  }
+  setMenuA11y(false);
+
   const toggleMenu = () => {
     const isOpen = toggleBtn.classList.toggle('open');
     mobileMenu.classList.toggle('open', isOpen);
