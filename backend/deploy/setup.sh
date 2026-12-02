@@ -5,10 +5,14 @@ set -euo pipefail
 [[ $EUID -eq 0 ]] || { echo "Run with sudo"; exit 1; }
 cd "$(dirname "$0")/.."
 APP=/opt/jsr-inquiry
+# No interactive dialogs (iptables-persistent "save rules?", needrestart "restart services?")
+export DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a
+echo iptables-persistent iptables-persistent/autosave_v4 boolean true | debconf-set-selections
+echo iptables-persistent iptables-persistent/autosave_v6 boolean true | debconf-set-selections
 
 echo "==> System updates and automatic security patches"
 apt-get update
-DEBIAN_FRONTEND=noninteractive apt-get -y upgrade
+apt-get -y upgrade
 apt-get install -y unattended-upgrades sqlite3 curl ca-certificates gnupg debian-keyring debian-archive-keyring apt-transport-https iptables-persistent
 dpkg-reconfigure -f noninteractive unattended-upgrades
 
