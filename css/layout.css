@@ -120,6 +120,8 @@ img {
   color: var(--color-text-dark-primary);
   border-top: 1px solid var(--border-dark);
   border-bottom: 1px solid var(--border-dark);
+  --logo-plate-bg: #F1F5F9;
+  --logo-plate-border: rgba(255, 255, 255, 0.16);
 }
 
 .section-dark h1,

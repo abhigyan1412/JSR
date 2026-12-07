@@ -34,7 +34,7 @@ function applyTheme(theme) {
 }
 
 function initThemeToggle() {
-  const current = document.documentElement.getAttribute('data-theme') || 'dark';
+  const current = document.documentElement.getAttribute('data-theme') || 'light';
   applyTheme(current);
 
   document.addEventListener('click', (e) => {
@@ -229,7 +229,7 @@ function initMobileNavigation() {
       themeRow.appendChild(labelSpan);
       themeRow.appendChild(toggleClone);
       mobileMenu.appendChild(themeRow);
-      applyTheme(document.documentElement.getAttribute('data-theme') || 'dark');
+      applyTheme(document.documentElement.getAttribute('data-theme') || 'light');
     }
   }
 
