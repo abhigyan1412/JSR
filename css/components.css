@@ -1483,6 +1483,16 @@ body.has-dark-hero .site-header:not(.scrolled):not(.mega-open) .hamburger {
   object-fit: contain;
 }
 
+:root[data-theme="dark"] .proof-logo {
+  background-color: #162238;
+  border-color: var(--border-dark);
+}
+
+:root[data-theme="dark"] .proof-logo img {
+  filter: invert(1) hue-rotate(180deg) brightness(1.1);
+  mix-blend-mode: screen;
+}
+
 .proof-sector {
   font-family: var(--font-body);
   font-size: var(--fs-2xs);
@@ -2269,6 +2279,26 @@ textarea.form-control { min-height: 104px; resize: vertical; }
   max-height: 30px;
   max-width: 120px;
   object-fit: contain;
+}
+
+.customer-logo-fallback {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  color: var(--color-text-light-primary);
+}
+
+:root[data-theme="dark"] .customer-logo-box {
+  background-color: #162238;
+  border-color: var(--border-dark);
+}
+
+:root[data-theme="dark"] .customer-logo-img {
+  filter: invert(1) hue-rotate(180deg) brightness(1.1);
+  mix-blend-mode: screen;
 }
 
 .customer-badge {
