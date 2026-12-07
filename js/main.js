@@ -197,6 +197,7 @@ function initMobileNavigation() {
     if (profileLink) {
       const pClone = document.createElement('a');
       pClone.href = profileLink.getAttribute('href');
+      if (profileLink.hasAttribute('download')) pClone.setAttribute('download', profileLink.getAttribute('download'));
       pClone.className = 'btn btn-outline w-full';
       pClone.style.color = '#FFFFFF';
       pClone.style.borderColor = 'rgba(255,255,255,0.24)';
