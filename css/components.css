@@ -2180,7 +2180,16 @@ textarea.form-control { min-height: 104px; resize: vertical; }
   overflow: hidden;
 }
 
-.map-iframe { width: 100%; height: 100%; border: 0; }
+.map-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  transition: filter var(--transition-normal);
+}
+
+:root[data-theme="dark"] .map-iframe {
+  filter: invert(92%) hue-rotate(180deg) brightness(95%) contrast(92%) saturate(85%);
+}
 
 /* Subpage CTA Banner */
 .cta-banner {
