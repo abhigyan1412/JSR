@@ -19,9 +19,15 @@
   <meta name="twitter:image" content="https://jsrnetsol.com/assets/logos/jsr.png">
   <meta name="twitter:image:alt" content="JSR NetSol logo">
   <link rel="icon" type="image/png" href="assets/logos/jsr.png">
-  <link rel="stylesheet" href="css/variables.css?v=20261205">
-  <link rel="stylesheet" href="css/layout.css?v=20261205">
-  <link rel="stylesheet" href="css/components.css?v=20261205">
+  <link rel="preload" as="image" href="assets/images/editorial/hero-datacenter.webp">
+  <script>
+  (function(){var t='light';try{var s=localStorage.getItem('jsr-theme');if(s==='dark'||s==='light')t=s;}catch(e){}document.documentElement.setAttribute('data-theme',t);})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/variables.css?v=20261207">
+  <link rel="stylesheet" href="css/layout.css?v=20261207">
+  <link rel="stylesheet" href="css/components.css?v=20261207">
   <script type="application/ld+json">
   [
     {
@@ -78,126 +84,39 @@
         "Arista network integrator"
       ],
       "brand": [
-        {
-          "@type": "Brand",
-          "name": "Dell Technologies"
-        },
-        {
-          "@type": "Brand",
-          "name": "HPE"
-        },
-        {
-          "@type": "Brand",
-          "name": "Juniper Networks"
-        },
-        {
-          "@type": "Brand",
-          "name": "Arista Networks"
-        },
-        {
-          "@type": "Brand",
-          "name": "Aruba"
-        },
-        {
-          "@type": "Brand",
-          "name": "Extreme Networks"
-        },
-        {
-          "@type": "Brand",
-          "name": "Fortinet"
-        },
-        {
-          "@type": "Brand",
-          "name": "Palo Alto"
-        },
-        {
-          "@type": "Brand",
-          "name": "CheckPoint"
-        },
-        {
-          "@type": "Brand",
-          "name": "CrowdStrike"
-        },
-        {
-          "@type": "Brand",
-          "name": "Sophos"
-        },
-        {
-          "@type": "Brand",
-          "name": "Forcepoint"
-        },
-        {
-          "@type": "Brand",
-          "name": "OpenText"
-        },
-        {
-          "@type": "Brand",
-          "name": "Nutanix"
-        },
-        {
-          "@type": "Brand",
-          "name": "Proxmox"
-        },
-        {
-          "@type": "Brand",
-          "name": "VMware"
-        },
-        {
-          "@type": "Brand",
-          "name": "Veeam"
-        },
-        {
-          "@type": "Brand",
-          "name": "NetApp"
-        },
-        {
-          "@type": "Brand",
-          "name": "AWS"
-        },
-        {
-          "@type": "Brand",
-          "name": "Lenovo Enterprise"
-        },
-        {
-          "@type": "Brand",
-          "name": "Asus"
-        },
-        {
-          "@type": "Brand",
-          "name": "Tyrone"
-        },
-        {
-          "@type": "Brand",
-          "name": "TP-Link"
-        }
+        { "@type": "Brand", "name": "Dell Technologies" },
+        { "@type": "Brand", "name": "HPE" },
+        { "@type": "Brand", "name": "Juniper Networks" },
+        { "@type": "Brand", "name": "Arista Networks" },
+        { "@type": "Brand", "name": "Aruba" },
+        { "@type": "Brand", "name": "Extreme Networks" },
+        { "@type": "Brand", "name": "Fortinet" },
+        { "@type": "Brand", "name": "Palo Alto" },
+        { "@type": "Brand", "name": "CheckPoint" },
+        { "@type": "Brand", "name": "CrowdStrike" },
+        { "@type": "Brand", "name": "Sophos" },
+        { "@type": "Brand", "name": "Forcepoint" },
+        { "@type": "Brand", "name": "OpenText" },
+        { "@type": "Brand", "name": "Nutanix" },
+        { "@type": "Brand", "name": "Proxmox" },
+        { "@type": "Brand", "name": "VMware" },
+        { "@type": "Brand", "name": "Veeam" },
+        { "@type": "Brand", "name": "NetApp" },
+        { "@type": "Brand", "name": "AWS" },
+        { "@type": "Brand", "name": "Lenovo Enterprise" },
+        { "@type": "Brand", "name": "Asus" },
+        { "@type": "Brand", "name": "Tyrone" },
+        { "@type": "Brand", "name": "TP-Link" }
       ],
       "email": "sales@jsrnetsol.com",
       "telephone": "+91-9810078410",
       "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "ISO 9001:2015"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "ISO 14001:2015"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "ISO 27001:2022"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "CMMI Level 5"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Udyam MSME Registered"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "GeM Vendor"
-        }
+        { "@type": "EducationalOccupationalCredential", "name": "ISO 9001:2015" },
+        { "@type": "EducationalOccupationalCredential", "name": "ISO 14001:2015" },
+        { "@type": "EducationalOccupationalCredential", "name": "ISO 27001:2022" },
+        { "@type": "EducationalOccupationalCredential", "name": "CMMI Level 5" },
+        { "@type": "EducationalOccupationalCredential", "name": "Udyam MSME Registered" },
+        { "@type": "EducationalOccupationalCredential", "name": "GeM Vendor" }
       ],
       "award": [
         "ISO 9001:2015",
@@ -238,14 +157,7 @@
       },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday"
-        ],
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
         "opens": "09:00",
         "closes": "18:00"
       },
@@ -253,76 +165,22 @@
         "@type": "OfferCatalog",
         "name": "IT Infrastructure Services & Solutions",
         "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Consulting & Solution Design"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Deployment & Integration"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Managed IT Services"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "IT Facility Management Services (FMS)"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Annual Maintenance & Support (AMC)"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Technology Refresh & Migration"
-            }
-          }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consulting & Solution Design" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Deployment & Integration" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Managed IT Services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "IT Facility Management Services (FMS)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Annual Maintenance & Support (AMC)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technology Refresh & Migration" } }
         ]
       },
       "email": "sales@jsrnetsol.com",
       "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "ISO 9001:2015"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "ISO 14001:2015"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "ISO 27001:2022"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "CMMI Level 5"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Udyam MSME Registered"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "GeM Vendor"
-        }
+        { "@type": "EducationalOccupationalCredential", "name": "ISO 9001:2015" },
+        { "@type": "EducationalOccupationalCredential", "name": "ISO 14001:2015" },
+        { "@type": "EducationalOccupationalCredential", "name": "ISO 27001:2022" },
+        { "@type": "EducationalOccupationalCredential", "name": "CMMI Level 5" },
+        { "@type": "EducationalOccupationalCredential", "name": "Udyam MSME Registered" },
+        { "@type": "EducationalOccupationalCredential", "name": "GeM Vendor" }
       ],
       "award": [
         "ISO 9001:2015",
@@ -361,588 +219,819 @@
   ]
   </script>
 </head>
-<body>
+<body class="has-dark-hero">
 
-  <!-- Header Section -->
+  <!-- 1. Sticky Header & Structured Mega-Menu -->
   <header class="site-header">
     <div class="container header-container">
       <a href="index.html" class="logo" aria-label="JSR NetSol Home">
-        <img src="assets/logos/jsr.png" alt="JSR NetSol Logo" class="logo-img">
+        <img src="assets/logos/jsr.png" alt="JSR NetSol Logo" class="logo-img" width="34" height="34">
         <span class="logo-text">JSR <span>NetSol</span></span>
       </a>
-      
+
       <nav class="nav-menu" aria-label="Main Navigation">
         <ul class="nav-list">
-          <li><a href="index.html" class="nav-link active">Home</a></li>
-          <li><a href="services.html" class="nav-link">Services</a></li>
-          <li><a href="solutions.html" class="nav-link">Solutions</a></li>
-          <li><a href="customers.html" class="nav-link">Customers</a></li>
-          <li><a href="about.html" class="nav-link">About Us</a></li>
-          <li><a href="contact.html" class="btn btn-orange btn-sm">Contact Us</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="mega-solutions">
+              Solutions
+              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="mega-panel" id="mega-solutions" role="region" aria-label="Solutions menu">
+              <div class="mega-grid">
+                <div>
+                  <div class="mega-col-title">Infrastructure &amp; Cloud</div>
+                  <div class="mega-list">
+                    <a href="solutions.html#data-center" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
+                      <span><span class="mega-link-title">Data Center &amp; Compute</span><span class="mega-link-desc">Rack/blade servers, HCI, and enterprise SAN/NAS storage.</span></span>
+                    </a>
+                    <a href="solutions.html#networking" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>
+                      <span><span class="mega-link-title">Enterprise Networking</span><span class="mega-link-desc">Core switching, SD-WAN, routing, and campus Wi-Fi.</span></span>
+                    </a>
+                    <a href="solutions.html#virtualization-cloud" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                      <span><span class="mega-link-title">Cloud &amp; Virtualization</span><span class="mega-link-desc">Private cloud, Proxmox VE, Nutanix, VMware, and AWS.</span></span>
+                    </a>
+                  </div>
+                </div>
+                <div>
+                  <div class="mega-col-title">Security, Recovery &amp; Distribution</div>
+                  <div class="mega-list">
+                    <a href="solutions.html#cybersecurity" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                      <span><span class="mega-link-title">Cybersecurity &amp; Zero Trust</span><span class="mega-link-desc">NGFW, EDR/XDR, WAAP, and secure edge enforcement.</span></span>
+                    </a>
+                    <a href="solutions.html#backup-dr" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+                      <span><span class="mega-link-title">Backup &amp; Disaster Recovery</span><span class="mega-link-desc">Immutable vaults, Veeam replication, and RPO/RTO drills.</span></span>
+                    </a>
+                    <a href="sunhillo.html" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M4 6h.01"/><path d="M2.29 9.62A10 10 0 1 0 21.31 8.35"/><path d="M16.24 7.76A6 6 0 1 0 8.23 16.67"/><path d="M12 18h.01"/><path d="M17.99 11.66A6 6 0 0 1 15.77 16.67"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg>
+                      <span><span class="mega-link-title">Authorized Distribution</span><span class="mega-link-desc">Sunhillo surveillance, Prophaze WAAP, and TechBridge.</span></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="mega-footer">
+                <span>Sub-practices: Compute, Storage, Wireless &amp; Secure Access</span>
+                <a href="solutions.html" class="mega-footer-cta">All Solutions &rarr;</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a href="services.html" class="nav-link">Services</a>
+          </li>
+
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="mega-partners">
+              Partners
+              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="mega-panel mega-panel--partners" id="mega-partners" role="region" aria-label="Partners menu">
+              <div class="mega-grid">
+                <div>
+                  <div class="mega-col-title">Authorized Distribution</div>
+                  <div class="mega-list">
+                    <a href="sunhillo.html" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                      <span><span class="mega-link-title">Sunhillo</span><span class="mega-link-desc">India, South &amp; SE Asia distributor for ADS-B, ASTERIX &amp; data diodes.</span></span>
+                    </a>
+                    <a href="index.html#distribution" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                      <span><span class="mega-link-title">Prophaze</span><span class="mega-link-desc">Kubernetes-native WAAP, API security, and bot mitigation.</span></span>
+                    </a>
+                    <a href="index.html#distribution" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                      <span><span class="mega-link-title">TechBridge</span><span class="mega-link-desc">Enterprise observability and security channel supply.</span></span>
+                    </a>
+                  </div>
+                </div>
+                <div>
+                  <div class="mega-col-title">Technology OEMs</div>
+                  <div class="mega-list">
+                    <a href="index.html#oem-ecosystem" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/></svg>
+                      <span><span class="mega-link-title">Compute, HCI &amp; Storage</span><span class="mega-link-desc">Dell, HPE, Lenovo, NetApp, Nutanix, Tyrone, Asus.</span></span>
+                    </a>
+                    <a href="index.html#oem-ecosystem" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                      <span><span class="mega-link-title">Networking &amp; Security</span><span class="mega-link-desc">Arista, Juniper, Aruba, Extreme, Palo Alto, Fortinet, CrowdStrike.</span></span>
+                    </a>
+                    <a href="index.html#oem-ecosystem" class="mega-link">
+                      <svg class="mega-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                      <span><span class="mega-link-title">Cloud, Virtualization &amp; Backup</span><span class="mega-link-desc">VMware, Proxmox, Veeam, AWS, OpenText.</span></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item"><a href="customers.html" class="nav-link">Customers</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
         </ul>
+
+        <div class="header-actions">
+          <a href="contact.html?interest=company-profile#contact" class="header-profile-link">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+            Download Profile
+          </a>
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </button>
+          <a href="contact.html" class="btn btn-primary btn-sm">Contact Us</a>
+        </div>
       </nav>
 
-      <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-controls="mobile-menu" aria-expanded="false">
-        <span class="hamburger"></span>
-      </button>
+      <div class="header-mobile-controls">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="hamburger"></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- Mobile Navigation Dropdown Menu -->
+  <!-- Mobile Navigation Drawer (Populated dynamically by main.js) -->
   <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation" aria-hidden="true" inert></nav>
 
   <main>
-    <!-- Hero Carousel (Strategic Premium Dark) -->
-    <section class="hero hero-carousel" aria-roledescription="carousel" aria-label="JSR NetSol highlights">
-      <div class="container">
-        <div class="hero-slides" id="hero-slides" aria-live="polite">
+    <!-- 2. Full-Bleed Editorial Hero (Max 3 Slides, 85vh Max-Height) -->
+    <section class="editorial-hero" aria-roledescription="carousel" aria-label="JSR NetSol featured capabilities">
+      <div class="editorial-hero-slides" id="hero-slides" aria-live="off">
 
-          <!-- Slide 1: Enterprise System Integration -->
-          <div class="hero-slide hero-layout is-active" id="hero-slide-1" role="group" aria-roledescription="slide" aria-label="1 of 4: Enterprise System Integration">
-            <div class="stack stack-md">
-              <span class="hero-subtitle">Enterprise System Integrator &amp; Authorized Distributor</span>
-              <h1 class="hero-title">Resilient IT Infrastructure &amp; Cybersecurity, Engineered for Scale</h1>
-              <p class="hero-desc">
-                Multi-OEM architecture, certified deployment, and SLA-backed lifecycle support across compute, networking, cloud, and security—delivered across 40+ Indian cities.
-              </p>
-              <div class="cluster">
-                <a href="contact.html" class="btn btn-secondary">
-                  Schedule Architecture Review
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="11" y2="6"></line><polyline points="5 6 11 6 11 12"></polyline></svg>
-                </a>
-                <a href="#solutions" class="btn btn-outline">Explore Solutions</a>
-              </div>
-            </div>
-            <div class="hero-visual">
-              <svg class="hero-svg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="JSR NetSol Enterprise IT Infrastructure and Cybersecurity Shield Diagram">
-                <title>Enterprise IT Infrastructure & Cybersecurity Integration Diagram</title>
-                <desc>A technical illustration showing secure server compute nodes connected to a central cyber security shield representing end-to-end IT infrastructure integrity.</desc>
-                <defs>
-                  <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#2563eb" />
-                    <stop offset="100%" stop-color="#06b6d4" />
-                  </linearGradient>
-                  <linearGradient id="gradient2" x1="0%" y1="100%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.3" />
-                    <stop offset="100%" stop-color="#2563eb" stop-opacity="0.3" />
-                  </linearGradient>
-                </defs>
-                <!-- Background grids and lines -->
-                <path d="M50 200 H350" stroke="url(#gradient2)" stroke-width="1.5" stroke-dasharray="8 6"/>
-                <path d="M200 50 V350" stroke="url(#gradient2)" stroke-width="1.5" stroke-dasharray="8 6"/>
-                <circle cx="200" cy="200" r="120" stroke="url(#gradient2)" stroke-width="1" stroke-dasharray="4 4"/>
-                <!-- Cyber Shield & Core Nodes -->
-                <polygon points="200,80 290,125 290,230 200,320 110,230 110,125" fill="none" stroke="url(#gradient1)" stroke-width="3" stroke-linejoin="round"/>
-                <polygon points="200,105 270,140 270,220 200,290 130,220 130,140" fill="rgba(37,99,235,0.06)" stroke="url(#gradient1)" stroke-dasharray="4 2" stroke-width="1.5" stroke-linejoin="round"/>
-                <!-- Pulsing outer nodes -->
-                <circle cx="200" cy="80" r="8" fill="#06b6d4"/>
-                <circle cx="290" cy="125" r="8" fill="#2563eb"/>
-                <circle cx="290" cy="230" r="8" fill="#06b6d4"/>
-                <circle cx="200" cy="320" r="8" fill="#2563eb"/>
-                <circle cx="110" cy="230" r="8" fill="#06b6d4"/>
-                <circle cx="110" cy="125" r="8" fill="#2563eb"/>
-                <!-- Center Shield Core -->
-                <path d="M200 150 L240 170 V210 L200 240 L160 210 V170 Z" fill="url(#gradient1)"/>
-              </svg>
-            </div>
+        <!-- Slide 1: Enterprise IT Infrastructure & Cybersecurity Integration -->
+        <div class="editorial-slide is-active" id="hero-slide-1" role="group" aria-roledescription="slide" aria-label="1 of 3: Enterprise Infrastructure">
+          <div class="editorial-slide-media">
+            <img src="assets/images/editorial/hero-datacenter.webp" alt="Enterprise data center server aisle engineered for high availability" width="1600" height="900" fetchpriority="high">
+            <div class="editorial-slide-scrim"></div>
           </div>
-
-          <!-- Slide 2: Sunhillo Distribution -->
-          <div class="hero-slide hero-layout" id="hero-slide-2" role="group" aria-roledescription="slide" aria-label="2 of 4: Sunhillo Distribution" aria-hidden="true">
-            <div class="stack stack-md">
-              <span class="hero-subtitle">Authorized Distributor</span>
-              <h2 class="hero-title">Mission-Critical Surveillance &amp; Aviation Data Solutions with Sunhillo</h2>
-              <p class="hero-desc">
-                Official distribution partner for Sunhillo across India, South &amp; South-East Asia — delivering ADS-B, ASTERIX conversion, hardware data diodes, and UAS / BVLOS telemetry integration.
+          <div class="container editorial-slide-inner">
+            <div class="editorial-slide-content">
+              <span class="editorial-slide-eyebrow">Enterprise System Integrator &middot; Pan-India Delivery</span>
+              <h1 class="editorial-slide-title">Enterprise IT Infrastructure &amp; Cybersecurity at Scale</h1>
+              <p class="editorial-slide-desc">
+                Multi-OEM compute, networking, and security integration delivered under strict SLAs across 40+ Indian cities.
               </p>
-              <div class="cluster">
-                <a href="sunhillo.html" class="btn btn-secondary">
-                  Explore Sunhillo Solutions
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="11" y2="6"></line><polyline points="5 6 11 6 11 12"></polyline></svg>
+              <div class="editorial-slide-actions">
+                <a href="#consultation" class="btn btn-primary btn-lg">Schedule Architecture Review</a>
+                <a href="#solutions" class="text-cta">
+                  Explore Solutions
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </a>
-                <a href="contact.html" class="btn btn-outline">Request Technical Briefing</a>
               </div>
-            </div>
-            <div class="hero-visual">
-              <figure class="hero-figure">
-                <svg class="hero-svg hero-svg-static" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hs2-title">
-                  <title id="hs2-title">ADS-B surveillance data flowing through ASTERIX conversion and a hardware data diode into a secure network</title>
-                  <defs>
-                    <linearGradient id="hs2-g1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient>
-                  </defs>
-                  <!-- Radar / ADS-B source -->
-                  <circle cx="200" cy="80" r="50" stroke="#06b6d4" stroke-opacity="0.25" stroke-dasharray="4 4"/>
-                  <circle cx="200" cy="80" r="30" stroke="#06b6d4" stroke-opacity="0.45"/>
-                  <path d="M200 80 L236 58" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/>
-                  <path d="M188 92 l12 -24 l12 24 l-12 -6 z" fill="url(#hs2-g1)"/>
-                  <text x="200" y="152" text-anchor="middle" class="hero-svg-label">ADS-B / RADAR</text>
-                  <!-- Flow lines -->
-                  <path d="M200 160 V188" stroke="url(#hs2-g1)" stroke-width="2" stroke-dasharray="6 4" class="hero-flow"/>
-                  <!-- ASTERIX converter -->
-                  <rect x="120" y="190" width="160" height="44" rx="8" fill="rgba(37,99,235,0.10)" stroke="url(#hs2-g1)" stroke-width="2"/>
-                  <text x="200" y="217" text-anchor="middle" class="hero-svg-label hero-svg-label-strong">ASTERIX CONVERSION</text>
-                  <path d="M200 234 V262" stroke="url(#hs2-g1)" stroke-width="2" stroke-dasharray="6 4" class="hero-flow"/>
-                  <!-- Data diode -->
-                  <rect x="140" y="264" width="120" height="44" rx="8" fill="rgba(6,182,212,0.10)" stroke="#06b6d4" stroke-width="2"/>
-                  <path d="M178 286 h30 M200 278 l10 8 l-10 8" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  <line x1="214" y1="276" x2="214" y2="296" stroke="#06b6d4" stroke-width="2"/>
-                  <text x="200" y="326" text-anchor="middle" class="hero-svg-label">HARDWARE DATA DIODE</text>
-                  <path d="M200 332 V350" stroke="url(#hs2-g1)" stroke-width="2" stroke-dasharray="6 4" class="hero-flow"/>
-                  <!-- Secure destinations -->
-                  <rect x="70" y="352" width="110" height="30" rx="6" stroke="#2563eb" stroke-width="1.5"/>
-                  <text x="125" y="372" text-anchor="middle" class="hero-svg-label">ATM / C2</text>
-                  <rect x="220" y="352" width="110" height="30" rx="6" stroke="#2563eb" stroke-width="1.5"/>
-                  <text x="275" y="372" text-anchor="middle" class="hero-svg-label">UAS / BVLOS</text>
-                  <path d="M125 352 V346 H275 V352" stroke="#2563eb" stroke-opacity="0.6" stroke-width="1.5"/>
-                </svg>
-                <figcaption class="hero-figure-badge">
-                  <img src="assets/logos/oem/sunhillo.png" alt="Sunhillo logo" loading="lazy" onerror="this.style.display='none'">
-                  <span>Authorized Distributor</span>
-                </figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <!-- Slide 3: Hardware & Network Infrastructure -->
-          <div class="hero-slide hero-layout" id="hero-slide-3" role="group" aria-roledescription="slide" aria-label="3 of 4: Hardware and Network Infrastructure" aria-hidden="true">
-            <div class="stack stack-md">
-              <span class="hero-subtitle">Compute, Storage &amp; Networking</span>
-              <h2 class="hero-title">Enterprise Data Center, Server &amp; Spine-Leaf Network Architectures</h2>
-              <p class="hero-desc">
-                Right-fit rack/blade compute, all-flash SAN/NAS storage, and high-throughput campus and data center switching engineered with Dell Technologies, HPE, Lenovo, Arista, and Juniper.
-              </p>
-              <div class="cluster">
-                <a href="solutions.html#compute" class="btn btn-secondary">
-                  Explore Hardware Stack
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="11" y2="6"></line><polyline points="5 6 11 6 11 12"></polyline></svg>
-                </a>
-                <a href="contact.html?interest=compute" class="btn btn-outline">Request BoM &amp; TCO</a>
-              </div>
-            </div>
-            <div class="hero-visual">
-              <svg class="hero-svg hero-svg-static" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hs3-title">
-                <title id="hs3-title">Spine-leaf switching fabric connecting compute nodes and storage arrays with redundant links</title>
-                <defs>
-                  <linearGradient id="hs3-g1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient>
-                </defs>
-                <!-- Spine -->
-                <rect x="90" y="50" width="90" height="34" rx="6" fill="rgba(37,99,235,0.12)" stroke="url(#hs3-g1)" stroke-width="2"/>
-                <rect x="220" y="50" width="90" height="34" rx="6" fill="rgba(37,99,235,0.12)" stroke="url(#hs3-g1)" stroke-width="2"/>
-                <text x="135" y="72" text-anchor="middle" class="hero-svg-label hero-svg-label-strong">SPINE 1</text>
-                <text x="265" y="72" text-anchor="middle" class="hero-svg-label hero-svg-label-strong">SPINE 2</text>
-                <!-- Full mesh links -->
-                <g stroke="#06b6d4" stroke-opacity="0.45" stroke-width="1.5">
-                  <line x1="135" y1="84" x2="80" y2="150"/><line x1="135" y1="84" x2="200" y2="150"/><line x1="135" y1="84" x2="320" y2="150"/>
-                  <line x1="265" y1="84" x2="80" y2="150"/><line x1="265" y1="84" x2="200" y2="150"/><line x1="265" y1="84" x2="320" y2="150"/>
-                </g>
-                <!-- Leaf -->
-                <g fill="rgba(6,182,212,0.10)" stroke="#06b6d4" stroke-width="2">
-                  <rect x="45" y="150" width="70" height="28" rx="6"/><rect x="165" y="150" width="70" height="28" rx="6"/><rect x="285" y="150" width="70" height="28" rx="6"/>
-                </g>
-                <text x="80" y="169" text-anchor="middle" class="hero-svg-label">LEAF</text>
-                <text x="200" y="169" text-anchor="middle" class="hero-svg-label">LEAF</text>
-                <text x="320" y="169" text-anchor="middle" class="hero-svg-label">LEAF</text>
-                <g stroke="#2563eb" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="4 3">
-                  <line x1="80" y1="178" x2="80" y2="214"/><line x1="200" y1="178" x2="200" y2="214"/><line x1="320" y1="178" x2="320" y2="214"/>
-                </g>
-                <!-- Compute rack -->
-                <g stroke="url(#hs3-g1)" stroke-width="1.5">
-                  <rect x="40" y="214" width="80" height="140" rx="6" fill="rgba(37,99,235,0.06)"/>
-                  <rect x="50" y="226" width="60" height="16" rx="3"/><rect x="50" y="250" width="60" height="16" rx="3"/><rect x="50" y="274" width="60" height="16" rx="3"/><rect x="50" y="298" width="60" height="16" rx="3"/>
-                </g>
-                <g fill="#06b6d4"><circle cx="100" cy="234" r="2.5"/><circle cx="100" cy="258" r="2.5"/><circle cx="100" cy="282" r="2.5"/><circle cx="100" cy="306" r="2.5"/></g>
-                <text x="80" y="340" text-anchor="middle" class="hero-svg-label">COMPUTE</text>
-                <!-- Hypervisor / blade -->
-                <g stroke="url(#hs3-g1)" stroke-width="1.5">
-                  <rect x="160" y="214" width="80" height="140" rx="6" fill="rgba(37,99,235,0.06)"/>
-                  <rect x="170" y="226" width="12" height="88" rx="2"/><rect x="186" y="226" width="12" height="88" rx="2"/><rect x="202" y="226" width="12" height="88" rx="2"/><rect x="218" y="226" width="12" height="88" rx="2"/>
-                </g>
-                <text x="200" y="340" text-anchor="middle" class="hero-svg-label">BLADE</text>
-                <!-- Storage -->
-                <g stroke="#06b6d4" stroke-width="1.5">
-                  <rect x="280" y="214" width="80" height="140" rx="6" fill="rgba(6,182,212,0.06)"/>
-                  <ellipse cx="320" cy="236" rx="26" ry="8"/><path d="M294 236 v22 a26 8 0 0 0 52 0 v-22"/>
-                  <path d="M294 258 v22 a26 8 0 0 0 52 0 v-22"/><path d="M294 280 v22 a26 8 0 0 0 52 0 v-22"/>
-                </g>
-                <text x="320" y="340" text-anchor="middle" class="hero-svg-label">ALL-FLASH</text>
-              </svg>
-            </div>
-          </div>
-
-          <!-- Slide 4: Software, Cybersecurity & Backup -->
-          <div class="hero-slide hero-layout" id="hero-slide-4" role="group" aria-roledescription="slide" aria-label="4 of 4: Cybersecurity, Virtualization and Backup" aria-hidden="true">
-            <div class="stack stack-md">
-              <span class="hero-subtitle">Cyber Resilience &amp; Software</span>
-              <h2 class="hero-title">Zero-Trust Cybersecurity, Virtualization &amp; Ransomware Recovery</h2>
-              <p class="hero-desc">
-                End-to-end threat prevention, private cloud, and immutable backup/DR powered by Palo Alto Networks, Fortinet, CrowdStrike, Veeam, Nutanix, and Proxmox VE.
-              </p>
-              <div class="cluster">
-                <a href="solutions.html#cybersecurity" class="btn btn-secondary">
-                  Explore Security &amp; Backup
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="11" y2="6"></line><polyline points="5 6 11 6 11 12"></polyline></svg>
-                </a>
-                <a href="contact.html?interest=cybersecurity" class="btn btn-outline">Book Security Assessment</a>
-              </div>
-            </div>
-            <div class="hero-visual">
-              <svg class="hero-svg hero-svg-static" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hs4-title">
-                <title id="hs4-title">Layered NGFW and EDR defenses around virtualised workloads, replicating to an immutable backup vault</title>
-                <defs>
-                  <linearGradient id="hs4-g1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient>
-                </defs>
-                <!-- Defense rings -->
-                <circle cx="150" cy="170" r="120" stroke="#2563eb" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
-                <circle cx="150" cy="170" r="88" stroke="url(#hs4-g1)" stroke-width="2.5"/>
-                <circle cx="150" cy="170" r="56" stroke="#06b6d4" stroke-width="2" fill="rgba(6,182,212,0.06)"/>
-                <text x="150" y="44" text-anchor="middle" class="hero-svg-label">ZERO TRUST</text>
-                <text x="150" y="76" text-anchor="middle" class="hero-svg-label hero-svg-label-strong">NGFW</text>
-                <text x="150" y="108" text-anchor="middle" class="hero-svg-label">EDR / XDR</text>
-                <!-- Workloads (VMs) -->
-                <g stroke="url(#hs4-g1)" stroke-width="1.5" fill="rgba(37,99,235,0.15)">
-                  <rect x="122" y="146" width="24" height="20" rx="3"/><rect x="154" y="146" width="24" height="20" rx="3"/>
-                  <rect x="122" y="174" width="24" height="20" rx="3"/><rect x="154" y="174" width="24" height="20" rx="3"/>
-                </g>
-                <text x="150" y="212" text-anchor="middle" class="hero-svg-label">HCI / VMs</text>
-                <!-- Blocked threats -->
-                <g stroke="#f97316" stroke-width="2" stroke-linecap="round">
-                  <line x1="28" y1="96" x2="44" y2="112"/><line x1="44" y1="96" x2="28" y2="112"/>
-                  <line x1="22" y1="232" x2="38" y2="248"/><line x1="38" y1="232" x2="22" y2="248"/>
-                </g>
-                <!-- Replication to vault -->
-                <path d="M210 230 C 250 270, 270 290, 300 300" stroke="url(#hs4-g1)" stroke-width="2" stroke-dasharray="6 4" class="hero-flow"/>
-                <polygon points="300,292 312,302 298,308" fill="#06b6d4"/>
-                <!-- Immutable vault -->
-                <rect x="290" y="300" width="96" height="78" rx="8" fill="rgba(6,182,212,0.08)" stroke="#06b6d4" stroke-width="2"/>
-                <rect x="324" y="316" width="28" height="22" rx="3" stroke="#06b6d4" stroke-width="2"/>
-                <path d="M330 316 v-6 a8 8 0 0 1 16 0 v6" stroke="#06b6d4" stroke-width="2"/>
-                <text x="338" y="358" text-anchor="middle" class="hero-svg-label hero-svg-label-strong">IMMUTABLE</text>
-                <text x="338" y="371" text-anchor="middle" class="hero-svg-label">BACKUP / DR</text>
-              </svg>
             </div>
           </div>
         </div>
 
-        <!-- Carousel controls -->
-        <div class="hero-controls">
-          <button type="button" class="hero-arrow hero-prev" aria-controls="hero-slides" aria-label="Previous slide">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
-          </button>
-          <div class="hero-dots" role="group" aria-label="Choose slide">
-            <button type="button" class="hero-dot is-active" aria-controls="hero-slide-1" aria-label="Slide 1: Enterprise Integration" aria-current="true"><span class="hero-dot-label">Integration</span><span class="hero-dot-bar"><span class="hero-dot-fill"></span></span></button>
-            <button type="button" class="hero-dot" aria-controls="hero-slide-2" aria-label="Slide 2: Sunhillo Distribution"><span class="hero-dot-label">Sunhillo</span><span class="hero-dot-bar"><span class="hero-dot-fill"></span></span></button>
-            <button type="button" class="hero-dot" aria-controls="hero-slide-3" aria-label="Slide 3: Hardware and Networking"><span class="hero-dot-label">Infrastructure</span><span class="hero-dot-bar"><span class="hero-dot-fill"></span></span></button>
-            <button type="button" class="hero-dot" aria-controls="hero-slide-4" aria-label="Slide 4: Cybersecurity and Backup"><span class="hero-dot-label">Cyber &amp; Backup</span><span class="hero-dot-bar"><span class="hero-dot-fill"></span></span></button>
+        <!-- Slide 2: Authorized Distributor for Sunhillo -->
+        <div class="editorial-slide" id="hero-slide-2" role="group" aria-roledescription="slide" aria-label="2 of 3: Sunhillo Authorized Distributor" aria-hidden="true">
+          <div class="editorial-slide-media">
+            <img src="assets/images/editorial/hero-sunhillo.webp" alt="Aviation air traffic control tower and surveillance radar at dusk" width="1600" height="900" loading="lazy">
+            <div class="editorial-slide-scrim"></div>
           </div>
-          <button type="button" class="hero-arrow hero-next" aria-controls="hero-slides" aria-label="Next slide">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
-          </button>
+          <div class="container editorial-slide-inner">
+            <div class="editorial-slide-content">
+              <span class="editorial-slide-eyebrow">Authorized Distributor &middot; India, South &amp; South-East Asia</span>
+              <h2 class="editorial-slide-title">Authorized Sunhillo Partner for Airspace Surveillance</h2>
+              <p class="editorial-slide-desc">
+                Regional supply, integration, and lifecycle support for ADS-B receivers, ASTERIX conversion, hardware data diodes, and UAS/BVLOS telemetry.
+              </p>
+              <div class="editorial-slide-actions">
+                <a href="sunhillo.html" class="btn btn-primary btn-lg">Explore Sunhillo Portfolio</a>
+                <a href="contact.html?interest=networking" class="text-cta">
+                  Request Technical Briefing
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3: Zero-Trust Security, Virtualization & Immutable Recovery -->
+        <div class="editorial-slide" id="hero-slide-3" role="group" aria-roledescription="slide" aria-label="3 of 3: Zero-Trust Security and Immutable Recovery" aria-hidden="true">
+          <div class="editorial-slide-media">
+            <img src="assets/images/editorial/hero-cybersecurity.webp" alt="Enterprise cybersecurity and network operations engineering center" width="1600" height="900" loading="lazy">
+            <div class="editorial-slide-scrim"></div>
+          </div>
+          <div class="container editorial-slide-inner">
+            <div class="editorial-slide-content">
+              <span class="editorial-slide-eyebrow">Cyber Resilience &amp; Private Cloud</span>
+              <h2 class="editorial-slide-title">Zero-Trust Security, Virtualization &amp; Immutable Recovery</h2>
+              <p class="editorial-slide-desc">
+                Hardened perimeter defense, hypervisor modernization, and ransomware-ready backup engineered with certified enterprise OEMs.
+              </p>
+              <div class="editorial-slide-actions">
+                <a href="solutions.html#cybersecurity" class="btn btn-primary btn-lg">Review Security Stack</a>
+                <a href="#consultation" class="text-cta">
+                  Book Security Assessment
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </section>
 
-    <!-- Certification Trust Strip -->
-    <section class="trust-strip" aria-label="Certifications and registrations">
-      <div class="container">
-        <ul class="trust-badges">
-          <li class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>ISO 27001:2022</li>
-          <li class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>ISO 9001:2015</li>
-          <li class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>ISO 14001:2015</li>
-          <li class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"></circle><polyline points="8.2 13.4 7 22 12 19 17 22 15.8 13.4"></polyline></svg>CMMI Level 5</li>
-          <li class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"></path><path d="M5 21V10l7-5 7 5v11"></path><path d="M9 21v-6h6v6"></path></svg>GeM Registered Vendor</li>
-          <li class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><polyline points="8 12 11 15 16 9"></polyline></svg>Udyam MSME</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Impact Metrics Bar -->
-    <section class="section section-muted metrics-section metrics-bar" aria-label="Impact metrics">
-      <div class="container">
-        <div class="grid grid-4 text-center">
-          <div class="metric-card">
-            <div class="metric-value">200+</div>
-            <div class="metric-label">Enterprise Clients</div>
+      <!-- Minimal Bottom Progress Bar -->
+      <div class="editorial-hero-bar">
+        <div class="container editorial-hero-controls">
+          <div class="hero-progress-tracks" role="group" aria-label="Choose featured slide">
+            <button type="button" class="hero-progress-btn is-active" aria-controls="hero-slide-1" aria-current="true">
+              <span class="hero-progress-meta"><span>01</span><span class="hero-progress-label">Enterprise Infrastructure</span></span>
+              <span class="hero-progress-rail"><span class="hero-progress-fill"></span></span>
+            </button>
+            <button type="button" class="hero-progress-btn" aria-controls="hero-slide-2">
+              <span class="hero-progress-meta"><span>02</span><span class="hero-progress-label">Sunhillo Distribution</span></span>
+              <span class="hero-progress-rail"><span class="hero-progress-fill"></span></span>
+            </button>
+            <button type="button" class="hero-progress-btn" aria-controls="hero-slide-3">
+              <span class="hero-progress-meta"><span>03</span><span class="hero-progress-label">Zero-Trust &amp; Recovery</span></span>
+              <span class="hero-progress-rail"><span class="hero-progress-fill"></span></span>
+            </button>
           </div>
-          <div class="metric-card">
-            <div class="metric-value">40+</div>
-            <div class="metric-label">Cities Deployed</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-value">98%</div>
-            <div class="metric-label">Client Retention</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-value">10+</div>
-            <div class="metric-label">Years (Since 2016)</div>
+          <div class="hero-nav-arrows">
+            <button type="button" class="hero-nav-btn hero-prev" aria-controls="hero-slides" aria-label="Previous slide">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="hero-nav-btn hero-next" aria-controls="hero-slides" aria-label="Next slide">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Core Solutions Grid -->
+    <!-- 3. Authority & Metrics Strip (Light Band, Hairline Grid) -->
+    <section class="authority-strip" aria-label="Delivery metrics and compliance credentials">
+      <div class="container">
+        <div class="authority-metrics">
+          <div class="authority-metric">
+            <div class="authority-metric-value">200+</div>
+            <div class="authority-metric-label">Enterprise Clients</div>
+          </div>
+          <div class="authority-metric">
+            <div class="authority-metric-value">40+</div>
+            <div class="authority-metric-label">Cities Deployed</div>
+          </div>
+          <div class="authority-metric">
+            <div class="authority-metric-value">98%</div>
+            <div class="authority-metric-label">Client Retention</div>
+          </div>
+          <div class="authority-metric">
+            <div class="authority-metric-value">10+</div>
+            <div class="authority-metric-label">Years (Since 2016)</div>
+          </div>
+        </div>
+        <div class="authority-compliance">
+          <span class="authority-compliance-label">Assurance &amp; Governance</span>
+          <p class="authority-compliance-list">
+            ISO 27001:2022 &middot; ISO 9001:2015 &middot; ISO 14001:2015 &middot; CMMI Level 5 &middot; GeM Registered &middot; Udyam MSME
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Core Solutions — Image-Backed Editorial Grid (White Band) -->
     <section class="section" id="solutions">
       <div class="container">
-        <div class="section-header center">
-          <span class="section-label">Core Solutions</span>
-          <h2 class="section-title">Infrastructure, Security &amp; Distribution Under One Roof</h2>
-          <p class="section-desc">Six practice areas, each delivered by certified engineers from design through lifecycle support.</p>
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Core Practice Areas</span>
+            <h2 class="section-title">Infrastructure, Security &amp; Distribution</h2>
+            <p class="section-desc">Six specialized engineering practices delivered from architecture design through multi-year SLA support.</p>
+          </div>
+          <a href="solutions.html" class="text-cta">
+            View Full Practice Matrix
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
         </div>
 
-        <div class="grid grid-3">
-          <a href="solutions.html#data-center" class="card stack solution-tile">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"></rect><rect x="2" y="14" width="20" height="8" rx="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+        <div class="solutions-editorial-grid">
+          <a href="solutions.html#data-center" class="solution-editorial-card">
+            <img src="assets/images/editorial/sol-datacenter.webp" alt="Enterprise blade servers and compute rack hardware" width="960" height="720" loading="lazy">
+            <div class="solution-editorial-scrim"></div>
+            <div class="solution-editorial-body">
+              <h3 class="solution-editorial-title">Data Center &amp; Compute</h3>
+              <p class="solution-editorial-desc">High-availability servers, HCI clusters, and all-flash storage sized for enterprise workloads.</p>
+              <span class="solution-editorial-link">Explore Practice <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
             </div>
-            <h3 class="card-title">Data Center &amp; Compute</h3>
-            <p class="card-text">High-availability servers, hyper-converged infrastructure (HCI), and enterprise storage sized for mission-critical workloads.</p>
-            <span class="solution-tile-link">Explore data center <span aria-hidden="true">&rarr;</span></span>
           </a>
 
-          <a href="solutions.html#networking" class="card stack solution-tile">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="16" y="16" width="6" height="6" rx="1"></rect><path d="M5 16v-4h14v4"></path><line x1="12" y1="8" x2="12" y2="12"></line></svg>
+          <a href="solutions.html#networking" class="solution-editorial-card">
+            <img src="assets/images/editorial/sol-networking.webp" alt="Enterprise fiber optic patch panels and structured switch cabling" width="960" height="720" loading="lazy">
+            <div class="solution-editorial-scrim"></div>
+            <div class="solution-editorial-body">
+              <h3 class="solution-editorial-title">Enterprise Networking</h3>
+              <p class="solution-editorial-desc">Spine-leaf switching, multi-site SD-WAN, core routing, and high-density campus Wi-Fi.</p>
+              <span class="solution-editorial-link">Explore Practice <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
             </div>
-            <h3 class="card-title">Enterprise Networking</h3>
-            <p class="card-text">Campus switching, SD-WAN, high-density enterprise Wi-Fi, and core routing built for low-latency environments.</p>
-            <span class="solution-tile-link">Explore networking <span aria-hidden="true">&rarr;</span></span>
           </a>
 
-          <a href="solutions.html#cybersecurity" class="card stack solution-tile">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><rect x="9" y="11" width="6" height="5" rx="1"></rect><path d="M10 11V9a2 2 0 0 1 4 0v2"></path></svg>
+          <a href="solutions.html#cybersecurity" class="solution-editorial-card">
+            <img src="assets/images/editorial/sol-cybersecurity.webp" alt="Enterprise cybersecurity operations room and workstations" width="960" height="720" loading="lazy">
+            <div class="solution-editorial-scrim"></div>
+            <div class="solution-editorial-body">
+              <h3 class="solution-editorial-title">Cybersecurity &amp; Zero Trust</h3>
+              <p class="solution-editorial-desc">Next-generation firewalls, EDR/XDR, API protection, and compliant edge security.</p>
+              <span class="solution-editorial-link">Explore Practice <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
             </div>
-            <h3 class="card-title">Cybersecurity &amp; Zero Trust</h3>
-            <p class="card-text">Next-gen firewalls, EDR/XDR, WAAP/API protection, and secure edge architectures aligned with enterprise compliance.</p>
-            <span class="solution-tile-link">Explore cybersecurity <span aria-hidden="true">&rarr;</span></span>
           </a>
 
-          <a href="solutions.html#virtualization-cloud" class="card stack solution-tile">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+          <a href="solutions.html#virtualization-cloud" class="solution-editorial-card">
+            <img src="assets/images/editorial/sol-cloud.webp" alt="Modern private cloud data hall corridor with glass containment" width="960" height="720" loading="lazy">
+            <div class="solution-editorial-scrim"></div>
+            <div class="solution-editorial-body">
+              <h3 class="solution-editorial-title">Cloud &amp; Virtualization</h3>
+              <p class="solution-editorial-desc">Hybrid cloud architecture, Proxmox VE migrations, and software-defined private clouds.</p>
+              <span class="solution-editorial-link">Explore Practice <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
             </div>
-            <h3 class="card-title">Cloud &amp; Virtualization</h3>
-            <p class="card-text">Hybrid cloud integration, hypervisor modernization, and software-defined infrastructure optimization.</p>
-            <span class="solution-tile-link">Explore cloud &amp; virtualization <span aria-hidden="true">&rarr;</span></span>
           </a>
 
-          <a href="solutions.html#backup-dr" class="card stack solution-tile">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+          <a href="solutions.html#backup-dr" class="solution-editorial-card">
+            <img src="assets/images/editorial/sol-backup.webp" alt="Enterprise all-flash storage array inside secure vault room" width="960" height="720" loading="lazy">
+            <div class="solution-editorial-scrim"></div>
+            <div class="solution-editorial-body">
+              <h3 class="solution-editorial-title">Backup &amp; Disaster Recovery</h3>
+              <p class="solution-editorial-desc">Immutable repositories, automated DR failover, and verified RPO/RTO continuity frameworks.</p>
+              <span class="solution-editorial-link">Explore Practice <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
             </div>
-            <h3 class="card-title">Backup &amp; Disaster Recovery</h3>
-            <p class="card-text">Immutable backups, automated failover, and resilient RPO/RTO business continuity frameworks.</p>
-            <span class="solution-tile-link">Explore backup &amp; DR <span aria-hidden="true">&rarr;</span></span>
           </a>
 
-          <a href="#partners" class="card stack solution-tile">
-            <div class="card-icon card-icon-orange">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          <a href="#distribution" class="solution-editorial-card">
+            <img src="assets/images/editorial/sol-distribution.webp" alt="Airport surveillance radar dome and aviation communications infrastructure" width="960" height="720" loading="lazy">
+            <div class="solution-editorial-scrim"></div>
+            <div class="solution-editorial-body">
+              <h3 class="solution-editorial-title">Authorized Distribution</h3>
+              <p class="solution-editorial-desc">Direct regional distribution for Sunhillo surveillance, Prophaze WAAP, and TechBridge.</p>
+              <span class="solution-editorial-link">View Mandate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
             </div>
-            <h3 class="card-title">Authorized Distribution</h3>
-            <p class="card-text">Channel enablement and specialized supply across surveillance data distribution (<strong>Sunhillo</strong>), AI WAAP security (<strong>Prophaze</strong>), and observability/security platforms (<strong>TechBridge</strong>).</p>
-            <span class="solution-tile-link">View distribution partners <span aria-hidden="true">&rarr;</span></span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- Why JSR NetSol -->
-    <section class="section section-dark">
+    <!-- 5. Authorized Distribution Spotlight (Full-Bleed Dark Asymmetric Band) -->
+    <section class="section section-dark" id="distribution">
+      <div class="container">
+        <div class="distribution-split">
+          <div class="distribution-sticky">
+            <span class="eyebrow">Authorized Distribution</span>
+            <h2 class="section-title">Direct Regional Mandates for Specialized Infrastructure</h2>
+            <p class="section-desc">
+              Beyond enterprise system integration, JSR NetSol holds direct distribution rights for mission-critical surveillance, application security, and observability platforms with local engineering, GeM procurement readiness, and AMC execution.
+            </p>
+            <div class="distribution-mandate">
+              SUNHILLO REGIONAL TERRITORY<br>
+              India &middot; South Asia &middot; South-East Asia<br>
+              Verified on sunhillo.com/contact/#international
+            </div>
+          </div>
+
+          <div class="distribution-rows">
+            <article class="distribution-row">
+              <div class="distribution-logo-plate">
+                <img src="assets/logos/oem/sunhillo.png" alt="Sunhillo logo" loading="lazy">
+              </div>
+              <div>
+                <span class="distribution-row-tag">Aviation, Defence &amp; Airspace Surveillance</span>
+                <h3 class="distribution-row-title">Sunhillo</h3>
+                <p class="distribution-row-desc">
+                  Authorized distributor for ADS-B receivers, ASTERIX protocol conversion, SureSentry hardware data diodes, and UAS/BVLOS telemetry gateways across India, South, and South-East Asia.
+                </p>
+                <a href="sunhillo.html" class="text-cta">
+                  Explore Sunhillo Portfolio
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="distribution-row">
+              <div class="distribution-logo-plate">
+                <img src="assets/logos/oem/prophaze.png" alt="Prophaze logo" loading="lazy">
+              </div>
+              <div>
+                <span class="distribution-row-tag">Application &amp; API Security</span>
+                <h3 class="distribution-row-title">Prophaze</h3>
+                <p class="distribution-row-desc">
+                  Authorized channel partner for Kubernetes-native WAAP, automated API security, DDoS defense, and behavioral bot mitigation for cloud and hybrid workloads.
+                </p>
+                <a href="contact.html?interest=cybersecurity" class="text-cta">
+                  Request Prophaze Briefing
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="distribution-row">
+              <div class="distribution-logo-plate">
+                <img src="assets/logos/oem/techbridge.png" alt="TechBridge logo" loading="lazy">
+              </div>
+              <div>
+                <span class="distribution-row-tag">Observability &amp; Security Supply</span>
+                <h3 class="distribution-row-title">TechBridge</h3>
+                <p class="distribution-row-desc">
+                  Authorized distribution and channel enablement for enterprise observability, telemetry, and security management platforms across Indian enterprise and PSU accounts.
+                </p>
+                <a href="contact.html?interest=managed-services" class="text-cta">
+                  Inquire on Channel Supply
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. OEM Partner Ecosystem — Dual-Row Marquee + Expandable Category Drawer (Off-White Band) -->
+    <section class="section section-muted" id="oem-ecosystem">
       <div class="container">
         <div class="section-header center">
-          <span class="section-label">Why JSR NetSol</span>
-          <h2 class="section-title">Multi-OEM Engineering. Single-Point Accountability.</h2>
+          <span class="eyebrow">Technology OEM Ecosystem</span>
+          <h2 class="section-title">Authorized Across 23 Global Technology Leaders</h2>
+          <p class="section-desc">Direct multi-OEM access across compute, networking, cybersecurity, virtualization, and backup platforms.</p>
+        </div>
+      </div>
+
+      <div class="marquee-stack" aria-label="Technology OEM partner logos">
+        <!-- Row 1: Compute, Storage, Cloud & Virtualization -->
+        <div class="marquee-viewport">
+          <div class="marquee-track">
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/dell.png" alt="Dell Technologies"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/hpe.png" alt="HPE"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/lenovo.png" alt="Lenovo"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/netapp.webp" alt="NetApp"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/nutanix.png" alt="Nutanix"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/tyrone.png" alt="Tyrone"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/asus.webp" alt="Asus"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/vmware.png" alt="VMware"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/proxmox.png" alt="Proxmox"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/veeam.jpg" alt="Veeam"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/aws.webp" alt="AWS"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/opentext.jpg" alt="OpenText"></div>
+            <!-- Seamless loop duplicate -->
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/dell.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/hpe.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/lenovo.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/netapp.webp" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/nutanix.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/tyrone.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/asus.webp" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/vmware.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/proxmox.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/veeam.jpg" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/aws.webp" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/opentext.jpg" alt=""></div>
+          </div>
         </div>
 
-        <div class="grid grid-4">
-          <div class="card stack">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="3" x2="12" y2="21"></line><path d="M5 7h14"></path><path d="M5 7l-3 7a3 3 0 0 0 6 0z"></path><path d="M19 7l-3 7a3 3 0 0 0 6 0z"></path></svg>
-            </div>
-            <h3 class="card-title">Fit-First Architecture</h3>
-            <p class="card-text">Multi-vendor authorizations across 20+ global technology leaders let us optimize for workload performance and TCO—never single-OEM lock-in.</p>
-          </div>
-
-          <div class="card stack">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"></path><polyline points="21 3 21 9 15 9"></polyline></svg>
-            </div>
-            <h3 class="card-title">Full-Lifecycle Ownership</h3>
-            <p class="card-text">One accountable partner from BoQ design and staging to on-site installation, AMC, and L3 escalation.</p>
-          </div>
-
-          <div class="card stack">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"></circle><polyline points="8.2 13.4 7 22 12 19 17 22 15.8 13.4"></polyline></svg>
-            </div>
-            <h3 class="card-title">Certified Pre-Sales &amp; Delivery</h3>
-            <p class="card-text">In-house solution architects holding active credentials across Dell, HPE, Arista, NetApp, Fortinet, and Proxmox.</p>
-          </div>
-
-          <div class="card stack">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            </div>
-            <h3 class="card-title">Pan-India Field Readiness</h3>
-            <p class="card-text">Proven SLA execution across 40+ cities with spares logistics and full GeM/PSU procurement compliance.</p>
+        <!-- Row 2: Networking & Cybersecurity -->
+        <div class="marquee-viewport">
+          <div class="marquee-track marquee-track--reverse">
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/arista.png" alt="Arista Networks"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/hpe-juniper.jpg" alt="Juniper Networks"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/aruba.png" alt="HPE Aruba Networking"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/extreme.png" alt="Extreme Networks"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/tp-link.webp" alt="TP-Link"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/paloalto.png" alt="Palo Alto Networks"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/fortinet.svg" alt="Fortinet"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/checkpoint.png" alt="Check Point"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/crowdstrike.png" alt="CrowdStrike"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/sophos.png" alt="Sophos"></div>
+            <div class="marquee-logo-cell"><img src="assets/logos/oem/forcepoint.webp" alt="Forcepoint"></div>
+            <!-- Seamless loop duplicate -->
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/arista.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/hpe-juniper.jpg" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/aruba.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/extreme.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/tp-link.webp" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/paloalto.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/fortinet.svg" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/checkpoint.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/crowdstrike.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/sophos.png" alt=""></div>
+            <div class="marquee-logo-cell" aria-hidden="true"><img src="assets/logos/oem/forcepoint.webp" alt=""></div>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- Partner Ecosystem -->
-    <section class="section section-muted" id="partners">
       <div class="container">
-        <div class="section-header center">
-          <span class="section-label">Partner Ecosystem</span>
-          <h2 class="section-title">Authorized Distribution &amp; Technology Partners</h2>
-          <p class="section-desc">Direct distribution rights for specialized platforms, plus multi-OEM authorizations across compute, networking, security, and cloud.</p>
+        <div class="partner-drawer-trigger-wrap">
+          <button type="button" class="partner-drawer-toggle" id="partnerDrawerToggle" aria-expanded="false" aria-controls="partnerDirectoryDrawer">
+            View all partners by category
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
         </div>
 
-        <h3 class="partner-row-title">Authorized Distribution Partners</h3>
-        <div class="distributor-cards">
-          <a href="sunhillo.html" class="distributor-card">
-            <div class="distributor-logo">
-              <img src="assets/logos/oem/sunhillo.png" alt="Sunhillo logo" class="oem-logo" loading="lazy">
-            </div>
-            <h4 class="distributor-name">Sunhillo</h4>
-            <p class="distributor-desc">Surveillance data distribution: ADS-B, ASTERIX conversion, hardware data diodes, and UAS / BVLOS telemetry.</p>
-            <span class="solution-tile-link">View Sunhillo solutions <span aria-hidden="true">&rarr;</span></span>
-          </a>
-          <div class="distributor-card">
-            <div class="distributor-logo">
-              <img src="assets/logos/oem/prophaze.png" alt="Prophaze logo" class="oem-logo" loading="lazy">
-            </div>
-            <h4 class="distributor-name">Prophaze</h4>
-            <p class="distributor-desc">AI-driven WAAP security: web application firewall, bot mitigation, and API protection.</p>
+        <div class="partner-directory-drawer" id="partnerDirectoryDrawer" hidden>
+          <div class="partner-filter-bar" role="group" aria-label="Filter OEM partners by category">
+            <button type="button" class="partner-filter-btn is-active" data-category="all">All OEMs (23)</button>
+            <button type="button" class="partner-filter-btn" data-category="compute">Compute, HCI &amp; Storage</button>
+            <button type="button" class="partner-filter-btn" data-category="networking">Networking &amp; Edge</button>
+            <button type="button" class="partner-filter-btn" data-category="security">Cybersecurity</button>
+            <button type="button" class="partner-filter-btn" data-category="cloud">Cloud, Virtualization &amp; Backup</button>
           </div>
-          <div class="distributor-card">
-            <div class="distributor-logo">
-              <img src="assets/logos/oem/techbridge.png" alt="TechBridge logo" class="oem-logo" loading="lazy">
-            </div>
-            <h4 class="distributor-name">TechBridge</h4>
-            <p class="distributor-desc">Observability and security platforms with channel enablement and specialized supply.</p>
-          </div>
-        </div>
-
-        <h3 class="partner-row-title">Technology &amp; OEM Partners</h3>
-        <div class="partner-tabs" data-partner-tabs>
-          <div class="partner-tablist" role="tablist" aria-label="Technology and OEM partner categories" hidden>
-            <button type="button" class="partner-tab" role="tab" id="ptab-compute" aria-controls="ppanel-compute" aria-selected="true">Compute, HCI &amp; Storage</button>
-            <button type="button" class="partner-tab" role="tab" id="ptab-network" aria-controls="ppanel-network" aria-selected="false" tabindex="-1">Networking &amp; Edge</button>
-            <button type="button" class="partner-tab" role="tab" id="ptab-security" aria-controls="ppanel-security" aria-selected="false" tabindex="-1">Cybersecurity</button>
-            <button type="button" class="partner-tab" role="tab" id="ptab-cloud" aria-controls="ppanel-cloud" aria-selected="false" tabindex="-1">Cloud, Virtualization &amp; Backup</button>
-          </div>
-
-          <div class="partner-panel" role="tabpanel" id="ppanel-compute" aria-labelledby="ptab-compute" tabindex="0">
-            <h4 class="partner-panel-title">Compute, HCI &amp; Storage</h4>
-            <div class="oem-grid">
-              <div class="oem-item"><img src="assets/logos/oem/dell.png" alt="Dell Technologies logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/hpe.png" alt="HPE logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/lenovo.png" alt="Lenovo logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/netapp.webp" alt="NetApp logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/nutanix.png" alt="Nutanix logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/tyrone.png" alt="Tyrone logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/asus.webp" alt="Asus logo" class="oem-logo" loading="lazy"></div>
-            </div>
-          </div>
-
-          <div class="partner-panel" role="tabpanel" id="ppanel-network" aria-labelledby="ptab-network" tabindex="0">
-            <h4 class="partner-panel-title">Networking &amp; Edge</h4>
-            <div class="oem-grid">
-              <div class="oem-item"><img src="assets/logos/oem/arista.png" alt="Arista Networks logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/hpe-juniper.jpg" alt="Juniper Networks logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/aruba.png" alt="HPE Aruba Networking logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/extreme.png" alt="Extreme Networks logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/tp-link.webp" alt="TP-Link logo" class="oem-logo" loading="lazy"></div>
-            </div>
-          </div>
-
-          <div class="partner-panel" role="tabpanel" id="ppanel-security" aria-labelledby="ptab-security" tabindex="0">
-            <h4 class="partner-panel-title">Cybersecurity</h4>
-            <div class="oem-grid">
-              <div class="oem-item"><img src="assets/logos/oem/paloalto.png" alt="Palo Alto Networks logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/fortinet.svg" alt="Fortinet logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/checkpoint.png" alt="Check Point logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/crowdstrike.png" alt="CrowdStrike logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/sophos.png" alt="Sophos logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/forcepoint.webp" alt="Forcepoint logo" class="oem-logo" loading="lazy"></div>
-            </div>
-          </div>
-
-          <div class="partner-panel" role="tabpanel" id="ppanel-cloud" aria-labelledby="ptab-cloud" tabindex="0">
-            <h4 class="partner-panel-title">Cloud, Virtualization &amp; Backup</h4>
-            <div class="oem-grid">
-              <div class="oem-item"><img src="assets/logos/oem/vmware.png" alt="VMware logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/proxmox.png" alt="Proxmox logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/veeam.jpg" alt="Veeam logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/aws.webp" alt="AWS logo" class="oem-logo" loading="lazy"></div>
-              <div class="oem-item"><img src="assets/logos/oem/opentext.jpg" alt="OpenText logo" class="oem-logo" loading="lazy"></div>
-            </div>
+          <div class="partner-directory-grid">
+            <div class="partner-directory-item" data-category="compute"><img src="assets/logos/oem/dell.png" alt="Dell Technologies" loading="lazy"><span>Compute</span></div>
+            <div class="partner-directory-item" data-category="compute"><img src="assets/logos/oem/hpe.png" alt="HPE" loading="lazy"><span>Compute</span></div>
+            <div class="partner-directory-item" data-category="compute"><img src="assets/logos/oem/lenovo.png" alt="Lenovo" loading="lazy"><span>Compute</span></div>
+            <div class="partner-directory-item" data-category="compute"><img src="assets/logos/oem/netapp.webp" alt="NetApp" loading="lazy"><span>Storage</span></div>
+            <div class="partner-directory-item" data-category="compute"><img src="assets/logos/oem/nutanix.png" alt="Nutanix" loading="lazy"><span>HCI</span></div>
+            <div class="partner-directory-item" data-category="compute"><img src="assets/logos/oem/tyrone.png" alt="Tyrone" loading="lazy"><span>Compute</span></div>
+            <div class="partner-directory-item" data-category="compute"><img src="assets/logos/oem/asus.webp" alt="Asus" loading="lazy"><span>Compute</span></div>
+            <div class="partner-directory-item" data-category="networking"><img src="assets/logos/oem/arista.png" alt="Arista Networks" loading="lazy"><span>Networking</span></div>
+            <div class="partner-directory-item" data-category="networking"><img src="assets/logos/oem/hpe-juniper.jpg" alt="Juniper Networks" loading="lazy"><span>Networking</span></div>
+            <div class="partner-directory-item" data-category="networking"><img src="assets/logos/oem/aruba.png" alt="HPE Aruba" loading="lazy"><span>Networking</span></div>
+            <div class="partner-directory-item" data-category="networking"><img src="assets/logos/oem/extreme.png" alt="Extreme Networks" loading="lazy"><span>Networking</span></div>
+            <div class="partner-directory-item" data-category="networking"><img src="assets/logos/oem/tp-link.webp" alt="TP-Link" loading="lazy"><span>Edge</span></div>
+            <div class="partner-directory-item" data-category="security"><img src="assets/logos/oem/paloalto.png" alt="Palo Alto Networks" loading="lazy"><span>Security</span></div>
+            <div class="partner-directory-item" data-category="security"><img src="assets/logos/oem/fortinet.svg" alt="Fortinet" loading="lazy"><span>Security</span></div>
+            <div class="partner-directory-item" data-category="security"><img src="assets/logos/oem/checkpoint.png" alt="Check Point" loading="lazy"><span>Security</span></div>
+            <div class="partner-directory-item" data-category="security"><img src="assets/logos/oem/crowdstrike.png" alt="CrowdStrike" loading="lazy"><span>Security</span></div>
+            <div class="partner-directory-item" data-category="security"><img src="assets/logos/oem/sophos.png" alt="Sophos" loading="lazy"><span>Security</span></div>
+            <div class="partner-directory-item" data-category="security"><img src="assets/logos/oem/forcepoint.webp" alt="Forcepoint" loading="lazy"><span>Security</span></div>
+            <div class="partner-directory-item" data-category="cloud"><img src="assets/logos/oem/vmware.png" alt="VMware" loading="lazy"><span>Virtualization</span></div>
+            <div class="partner-directory-item" data-category="cloud"><img src="assets/logos/oem/proxmox.png" alt="Proxmox" loading="lazy"><span>Virtualization</span></div>
+            <div class="partner-directory-item" data-category="cloud"><img src="assets/logos/oem/veeam.jpg" alt="Veeam" loading="lazy"><span>Backup &amp; DR</span></div>
+            <div class="partner-directory-item" data-category="cloud"><img src="assets/logos/oem/aws.webp" alt="AWS" loading="lazy"><span>Cloud</span></div>
+            <div class="partner-directory-item" data-category="cloud"><img src="assets/logos/oem/opentext.jpg" alt="OpenText" loading="lazy"><span>Enterprise</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Client Proof (verified entries from customers.html) -->
+    <!-- 7. Why JSR NetSol — Asymmetric Split Editorial Section (White Band) -->
     <section class="section">
       <div class="container">
-        <div class="section-header center">
-          <span class="section-label">Client Proof</span>
-          <h2 class="section-title">Trusted Across Key Sectors</h2>
-          <p class="section-desc">Selected deployments from our customer portfolio.</p>
-        </div>
+        <div class="why-split">
+          <div>
+            <span class="eyebrow">Engineering Discipline</span>
+            <h2 class="section-title">Multi-OEM Engineering. Single-Point Accountability.</h2>
+            <p class="section-desc">
+              Enterprise infrastructure fails when procurement, architecture, and field maintenance are split across disconnected vendors. We unify BoQ sizing, staging, deployment, and post-warranty AMC under one accountable engineering team.
+            </p>
+          </div>
 
-        <div class="customer-grid customer-grid-featured">
-          <div class="customer-card">
-            <div class="customer-logo-box">
-              <img src="assets/logos/customers/aai.png" alt="Airports Authority of India Logo" class="customer-logo-img" loading="lazy">
-            </div>
-            <span class="customer-badge badge-gov-public">Government &amp; Public Sector</span>
-            <h3 class="customer-title">Airports Authority of India</h3>
-            <p class="customer-desc">Infrastructure projects at Delhi, Mumbai, Navi Mumbai, Jewar, Amritsar, Kolkata, Hyderabad and Chennai Airports.</p>
-          </div>
-          <div class="customer-card">
-            <div class="customer-logo-box">
-              <img src="assets/logos/customers/iffco.png" alt="IFFCO-Tokio General Insurance Company Limited Logo" class="customer-logo-img" loading="lazy">
-            </div>
-            <span class="customer-badge badge-bfsi-services">BFSI &amp; Services</span>
-            <h3 class="customer-title">IFFCO-Tokio General Insurance Company Limited</h3>
-            <p class="customer-desc">Multi-site routing and switching infrastructure deployment across 50+ locations.</p>
-          </div>
-          <div class="customer-card">
-            <div class="customer-logo-box">
-              <img src="assets/logos/customers/hitachi.png" alt="Hitachi Systems India Private Limited Logo" class="customer-logo-img" loading="lazy">
-            </div>
-            <span class="customer-badge badge-bfsi-services">BFSI &amp; Services</span>
-            <h3 class="customer-title">Hitachi Systems India Private Limited</h3>
-            <p class="customer-desc">Virtualization and Proxmox infrastructure solutions.</p>
-          </div>
+          <ol class="why-list">
+            <li class="why-item">
+              <span class="why-num">01</span>
+              <div>
+                <h3 class="why-item-title">Fit-First Architecture</h3>
+                <p class="why-item-desc">Direct authorizations across 23 global OEMs let us size every stack for workload performance and five-year TCO rather than single-vendor quotas.</p>
+              </div>
+            </li>
+            <li class="why-item">
+              <span class="why-num">02</span>
+              <div>
+                <h3 class="why-item-title">Full-Lifecycle Ownership</h3>
+                <p class="why-item-desc">One accountable partner from architecture design and pre-staging to rack installation, SLA-backed AMC, and L3 OEM escalation.</p>
+              </div>
+            </li>
+            <li class="why-item">
+              <span class="why-num">03</span>
+              <div>
+                <h3 class="why-item-title">Certified Pre-Sales &amp; Delivery</h3>
+                <p class="why-item-desc">In-house engineers holding active certifications across Dell, HPE, Arista, NetApp, Fortinet, and Proxmox VE.</p>
+              </div>
+            </li>
+            <li class="why-item">
+              <span class="why-num">04</span>
+              <div>
+                <h3 class="why-item-title">Pan-India Field Readiness</h3>
+                <p class="why-item-desc">Verified deployment and spares logistics across 40+ Indian cities with full GeM and PSU procurement compliance.</p>
+              </div>
+            </li>
+          </ol>
         </div>
-
-        <ul class="sector-strip" aria-label="Sectors served">
-          <li>Government &amp; PSU</li>
-          <li>Manufacturing &amp; Industrial</li>
-          <li>BFSI &amp; Services</li>
-          <li>Healthcare &amp; Life Sciences</li>
-          <li>Commercial &amp; Infrastructure</li>
-        </ul>
-        <p class="text-center mt-6">
-          <a href="customers.html" class="btn btn-primary">View All Customers</a>
-        </p>
       </div>
     </section>
 
-    <!-- Call to Action Banner -->
-    <section class="section">
+    <!-- 8. Client Proof & Sector Reach (Off-White Band) -->
+    <section class="section section-muted">
       <div class="container">
-        <div class="cta-banner">
-          <div class="cta-banner-content stack stack-md">
-            <h2>Ready to architect a resilient IT environment?</h2>
-            <p>Speak directly with our senior infrastructure architects to review your server workloads, networking layers, or security compliance targets.</p>
-            <div class="cluster">
-              <a href="contact.html" class="btn btn-secondary">Request a Consultation</a>
-              <a href="about.html" class="btn btn-outline">Learn More About Us</a>
+        <div class="section-header">
+          <span class="eyebrow">Verified Deployments</span>
+          <h2 class="section-title">Trusted Across Mission-Critical Sectors</h2>
+          <p class="section-desc">Selected infrastructure engagements from our active enterprise and public-sector portfolio.</p>
+        </div>
+
+        <div class="proof-grid">
+          <article class="proof-col">
+            <div class="proof-logo">
+              <img src="assets/logos/customers/aai.png" alt="Airports Authority of India">
+            </div>
+            <span class="proof-sector">Government &amp; Aviation</span>
+            <h3 class="proof-client">Airports Authority of India</h3>
+            <p class="proof-scope">Infrastructure projects at Delhi, Mumbai, Navi Mumbai, Jewar, Amritsar, Kolkata, Hyderabad, and Chennai Airports.</p>
+          </article>
+
+          <article class="proof-col">
+            <div class="proof-logo">
+              <img src="assets/logos/customers/iffco.png" alt="IFFCO-Tokio General Insurance">
+            </div>
+            <span class="proof-sector">BFSI &amp; Insurance</span>
+            <h3 class="proof-client">IFFCO-Tokio General Insurance</h3>
+            <p class="proof-scope">Multi-site routing and switching infrastructure deployment across 50+ locations nationwide.</p>
+          </article>
+
+          <article class="proof-col">
+            <div class="proof-logo">
+              <img src="assets/logos/customers/hitachi.png" alt="Hitachi Systems India">
+            </div>
+            <span class="proof-sector">Enterprise Technology</span>
+            <h3 class="proof-client">Hitachi Systems India</h3>
+            <p class="proof-scope">Enterprise virtualization and Proxmox infrastructure engineering and deployment.</p>
+          </article>
+        </div>
+
+        <div class="proof-footer">
+          <p class="sector-inline-list" aria-label="Sectors served">
+            Government &amp; PSU &middot; BFSI &middot; Manufacturing &middot; Healthcare &middot; Aviation &amp; Infrastructure
+          </p>
+          <a href="customers.html" class="text-cta">
+            View All Customers
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Technical Insights / Architecture Briefs (White Band) -->
+    <section class="section" id="insights">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Architecture Briefs</span>
+          <h2 class="section-title">Engineering Notes &amp; Reference Designs</h2>
+          <p class="section-desc">Concise technical briefs authored by our pre-sales and infrastructure integration team.</p>
+        </div>
+
+        <div class="insights-grid">
+          <article class="insight-article">
+            <a href="insights/adsb-asterix-airspace-surveillance.html" class="insight-thumb">
+              <img src="assets/images/editorial/hero-sunhillo.webp" alt="Aviation radar and air traffic surveillance infrastructure" width="960" height="600" loading="lazy">
+            </a>
+            <span class="insight-meta">Aviation &amp; Surveillance</span>
+            <h3 class="insight-title"><a href="insights/adsb-asterix-airspace-surveillance.html">ADS-B &amp; ASTERIX Data Distribution for Modern Airspace</a></h3>
+            <p class="insight-excerpt">Designing deterministic serial-to-IP radar conversion and hardware data diode isolation for multi-airport ANSP environments.</p>
+            <a href="insights/adsb-asterix-airspace-surveillance.html" class="text-cta">
+              Read Architecture Brief
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="insight-article">
+            <a href="insights/proxmox-ve-enterprise-virtualization.html" class="insight-thumb">
+              <img src="assets/images/editorial/sol-cloud.webp" alt="Enterprise private cloud virtualization corridor" width="960" height="600" loading="lazy">
+            </a>
+            <span class="insight-meta">Virtualization</span>
+            <h3 class="insight-title"><a href="insights/proxmox-ve-enterprise-virtualization.html">Evaluating Proxmox VE for Enterprise Virtualization</a></h3>
+            <p class="insight-excerpt">Cluster sizing, high-availability storage design, and migration runbooks for organizations modernizing hypervisor estates.</p>
+            <a href="insights/proxmox-ve-enterprise-virtualization.html" class="text-cta">
+              Read Architecture Brief
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="insight-article">
+            <a href="insights/immutable-backup-ransomware-recovery.html" class="insight-thumb">
+              <img src="assets/images/editorial/sol-backup.webp" alt="Enterprise immutable storage and disaster recovery hardware" width="960" height="600" loading="lazy">
+            </a>
+            <span class="insight-meta">Cyber Resilience</span>
+            <h3 class="insight-title"><a href="insights/immutable-backup-ransomware-recovery.html">Designing Immutable Backup &amp; Ransomware Recovery Architectures</a></h3>
+            <p class="insight-excerpt">Implementing hardened repositories, air-gapped DR replication, and verifiable clean-room recovery targets.</p>
+            <a href="insights/immutable-backup-ransomware-recovery.html" class="text-cta">
+              Read Architecture Brief
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Embedded Consultation & Qualification Split (Dark Band #0B1220) -->
+    <section class="section section-dark" id="consultation">
+      <div class="container">
+        <div class="consultation-split">
+          <div>
+            <span class="eyebrow">Engineering Desk</span>
+            <h2 class="section-title">Speak Directly with a Solution Architect</h2>
+            <p class="section-desc">
+              Share your infrastructure scope, tender BoM, or AMC requirements. Our Nehru Place pre-sales team responds with a validated architecture and commercial outline.
+            </p>
+
+            <div class="consultation-details">
+              <div>
+                <span class="consultation-detail-label">Head Office</span>
+                <p class="consultation-detail-value">M1-M2, Modi Towers, Nehru Place, New Delhi 110019, India</p>
+              </div>
+              <div>
+                <span class="consultation-detail-label">Direct Desk</span>
+                <p class="consultation-detail-value"><a href="tel:+919810078410">+91-9810078410</a></p>
+              </div>
+              <div>
+                <span class="consultation-detail-label">Sales &amp; Support</span>
+                <p class="consultation-detail-value">
+                  <a href="mailto:sales@jsrnetsol.com">sales@jsrnetsol.com</a> &middot; <a href="mailto:support@jsrnetsol.com">support@jsrnetsol.com</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="consultation-form-panel">
+            <form id="contactLeadForm" novalidate>
+              <div class="form-grid form-grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="contactName">Full Name *</label>
+                  <input type="text" id="contactName" name="name" class="form-control" placeholder="Your full name" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactCompany">Organization *</label>
+                  <input type="text" id="contactCompany" name="company" class="form-control" placeholder="Company or agency" autocomplete="organization" required>
+                </div>
+              </div>
+
+              <div class="form-grid form-grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="contactRole">Designation *</label>
+                  <input type="text" id="contactRole" name="role" class="form-control" placeholder="e.g. CIO, Head of IT" autocomplete="organization-title" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactOrgSize">Organization Size *</label>
+                  <select id="contactOrgSize" name="org_size" class="form-control" required>
+                    <option value="">Select headcount</option>
+                    <option value="<100">&lt;100 employees</option>
+                    <option value="100-500">100–500 employees</option>
+                    <option value="500-2000">500–2000 employees</option>
+                    <option value="2000+">2000+ employees</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-grid form-grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="contactEmail">Work Email *</label>
+                  <input type="email" id="contactEmail" name="email" class="form-control" placeholder="name@organization.com" autocomplete="email" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactPhone">Phone Number *</label>
+                  <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="+91 98100 XXXXX" autocomplete="tel" required>
+                </div>
+              </div>
+
+              <div class="form-grid form-grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="contactCity">City *</label>
+                  <input type="text" id="contactCity" name="city" class="form-control" placeholder="e.g. New Delhi" autocomplete="address-level2" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactInterest">Solution Interest *</label>
+                  <select id="contactInterest" name="interest" class="form-control" required>
+                    <option value="">Select practice area</option>
+                    <option value="data-center">Data Center &amp; Compute</option>
+                    <option value="networking">Networking</option>
+                    <option value="cybersecurity">Cybersecurity</option>
+                    <option value="virtualization-cloud">Cloud &amp; Virtualization</option>
+                    <option value="backup-dr">Backup &amp; DR</option>
+                    <option value="sunhillo-distribution">Sunhillo / Distribution</option>
+                    <option value="managed-services">AMC &amp; Managed Services</option>
+                    <option value="company-profile">Company Profile Request</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contactMessage">Project Scope (Optional)</label>
+                <textarea id="contactMessage" name="message" class="form-control" placeholder="Workload scale, timeline, or tender requirements..."></textarea>
+              </div>
+
+              <div class="hp-field" aria-hidden="true">
+                <label for="contactBotcheck">Leave this field empty</label>
+                <input type="text" id="contactBotcheck" name="botcheck" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-group">
+                <label class="consent-label" for="contactConsent">
+                  <input type="checkbox" id="contactConsent" name="privacy_consent" value="Agreed" required>
+                  <span>I agree to JSR NetSol processing my details to respond to this inquiry per the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. *</span>
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-full mt-2">Request Engineering Consultation</button>
+            </form>
+
+            <div id="formSuccessState" class="form-success-state">
+              <div class="success-icon-box">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <h3>Consultation Request Received</h3>
+              <p>Our pre-sales architecture team will contact you shortly to review your requirements.</p>
             </div>
           </div>
         </div>
@@ -950,72 +1039,78 @@
     </section>
   </main>
 
-  <!-- Footer Section -->
+  <!-- 11. Agency-Grade Dark Footer -->
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-col stack">
-        <a href="index.html" class="logo" aria-label="JSR NetSol Home">
-          <img src="assets/logos/jsr.png" alt="JSR NetSol Logo" class="logo-img">
-          <span class="logo-text" style="color: var(--color-text-dark-primary);">JSR <span style="color: var(--color-secondary);">NetSol</span></span>
-        </a>
-        <p class="mt-4">
-          Enterprise-grade IT infrastructure, security engineering, and multi-OEM system integration. Pan-India SLA delivery since 2016.
-        </p>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col stack">
+          <a href="index.html" class="logo" aria-label="JSR NetSol Home">
+            <img src="assets/logos/jsr.png" alt="JSR NetSol Logo" class="logo-img" width="34" height="34">
+            <span class="logo-text" style="color:#FFFFFF;">JSR <span style="color:#7DD3DF;">NetSol</span></span>
+          </a>
+          <p class="footer-brand-desc">
+            Multi-OEM IT infrastructure integration, cybersecurity engineering, and authorized distribution across India since 2016.
+          </p>
+          <p class="footer-credentials">
+            ISO 27001:2022 &middot; ISO 9001:2015 &middot; ISO 14001:2015<br>
+            CMMI Level 5 &middot; GeM Registered &middot; Udyam MSME
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Solutions</h3>
+          <ul class="footer-links">
+            <li><a href="solutions.html#data-center" class="footer-link">Data Center &amp; Compute</a></li>
+            <li><a href="solutions.html#networking" class="footer-link">Enterprise Networking</a></li>
+            <li><a href="solutions.html#cybersecurity" class="footer-link">Cybersecurity &amp; Zero Trust</a></li>
+            <li><a href="solutions.html#virtualization-cloud" class="footer-link">Cloud &amp; Virtualization</a></li>
+            <li><a href="solutions.html#backup-dr" class="footer-link">Backup &amp; Disaster Recovery</a></li>
+            <li><a href="solutions.html#storage" class="footer-link">Enterprise Storage</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Company &amp; Partners</h3>
+          <ul class="footer-links">
+            <li><a href="services.html" class="footer-link">Services &amp; AMC</a></li>
+            <li><a href="sunhillo.html" class="footer-link">Sunhillo Distribution</a></li>
+            <li><a href="customers.html" class="footer-link">Customers</a></li>
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+            <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Nehru Place HQ</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>M1-M2, Modi Towers, Nehru Place, New Delhi 110019, India</span>
+            </li>
+            <li class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+919810078410" class="footer-link">+91-9810078410</a>
+            </li>
+            <li class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span><a href="mailto:sales@jsrnetsol.com" class="footer-link">sales@jsrnetsol.com</a><br><a href="mailto:support@jsrnetsol.com" class="footer-link">support@jsrnetsol.com</a></span>
+            </li>
+          </ul>
+        </div>
       </div>
 
-      <div class="footer-col stack">
-        <h3>Quick Links</h3>
-        <ul class="footer-links">
-          <li><a href="index.html" class="footer-link">Home</a></li>
-          <li><a href="services.html" class="footer-link">Services</a></li>
-          <li><a href="solutions.html" class="footer-link">Solutions</a></li>
-          <li><a href="customers.html" class="footer-link">Customers</a></li>
-          <li><a href="about.html" class="footer-link">About Us</a></li>
-          <li><a href="sunhillo.html" class="footer-link">Sunhillo Partner</a></li>
-          <li><a href="contact.html" class="footer-link">Contact Us</a></li>
-          <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
-        </ul>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 JSR NetSol Private Limited. All Rights Reserved.</p>
+        <div class="footer-legal-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="sunhillo.html">Sunhillo Partner</a>
+          <a href="contact.html">Contact Desk</a>
+        </div>
       </div>
-
-      <div class="footer-col stack">
-        <h3>Key Solutions</h3>
-        <ul class="footer-links">
-          <li><a href="solutions.html#data-center" class="footer-link">Data Center Infrastructure</a></li>
-          <li><a href="solutions.html#networking" class="footer-link">Enterprise Networking</a></li>
-          <li><a href="solutions.html#cybersecurity" class="footer-link">Cybersecurity Solutions</a></li>
-          <li><a href="solutions.html#compute" class="footer-link">Servers & Compute Platforms</a></li>
-          <li><a href="solutions.html#storage" class="footer-link">Enterprise Storage Solutions</a></li>
-          <li><a href="solutions.html#virtualization-cloud" class="footer-link">Virtualization & Cloud Platforms</a></li>
-          <li><a href="solutions.html#backup-dr" class="footer-link">Backup & Disaster Recovery</a></li>
-          <li><a href="solutions.html#wireless-mobility" class="footer-link">Wireless & Mobility</a></li>
-          <li><a href="solutions.html#secure-access" class="footer-link">Secure Access & Edge Solutions</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col stack">
-        <h3>Contact Info</h3>
-        <ul class="footer-contact-list">
-          <li class="footer-contact-item">
-            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            <a href="tel:+919810078410" class="footer-link">+91-9810078410</a>
-          </li>
-          <li class="footer-contact-item">
-            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-            <span><a href="mailto:sales@jsrnetsol.com" class="footer-link">sales@jsrnetsol.com</a><br><a href="mailto:support@jsrnetsol.com" class="footer-link">support@jsrnetsol.com</a></span>
-          </li>
-          <li class="footer-contact-item">
-            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            <span>M1-M2, Modi Towers, Nehru Place, New Delhi 110019, India</span>
-          </li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p class="footer-copy">&copy; 2026 JSR NetSol Private Limited. All Rights Reserved. ISO 9001:2015, ISO 14001:2015 & ISO 27001:2022 Certified. CMMI Level 5. Udyam MSME Registered & GeM Vendor.</p>
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261205"></script>
+  <script src="js/main.js?v=20261207"></script>
 </body>
 </html>

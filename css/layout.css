@@ -1,11 +1,12 @@
-/* Layout Primitives & Core Styles for JSR NetSol */
+/* ==========================================================================
+   JSR NetSol v5 — Layout Primitives, Typography & Browser Surfaces
+   ========================================================================== */
 
-/* Reset & Base Styles */
 *, *::before, *::after {
   box-sizing: border-box;
 }
 
-body, h1, h2, h3, h4, p, figure, blockquote, dl, dd {
+body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd {
   margin: 0;
 }
 
@@ -17,6 +18,18 @@ ul, ol {
 
 html {
   scroll-behavior: smooth;
+  background-color: var(--color-light-bg);
+  overflow-x: clip;
+}
+
+/* Browser Surface Craft (Impeccable Craft Floor) */
+::selection {
+  background-color: var(--color-primary);
+  color: var(--btn-primary-fg);
+}
+
+input, textarea, select {
+  caret-color: var(--color-primary);
 }
 
 body {
@@ -28,6 +41,7 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
 }
 
 /* Typography Hierarchy */
@@ -35,22 +49,26 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   font-weight: 700;
   line-height: var(--lh-tight);
+  letter-spacing: -0.025em;
   color: var(--color-text-light-primary);
+  text-wrap: balance;
 }
 
-h1 { font-size: clamp(var(--fs-3xl), 8vw, var(--fs-6xl)); }
-h2 { font-size: clamp(var(--fs-2xl), 5vw, var(--fs-4xl)); }
-h3 { font-size: clamp(var(--fs-xl), 3vw, var(--fs-2xl)); }
-h4 { font-size: var(--fs-lg); }
+h1 { font-size: clamp(2.125rem, 4.5vw, var(--fs-5xl)); }
+h2 { font-size: clamp(1.75rem, 3.2vw, var(--fs-4xl)); }
+h3 { font-size: clamp(1.2rem, 2vw, var(--fs-2xl)); font-weight: 600; }
+h4 { font-size: var(--fs-lg); font-weight: 600; }
 
 p {
   color: var(--color-text-light-secondary);
   line-height: var(--lh-relaxed);
+  text-wrap: pretty;
 }
 
 a {
   color: inherit;
   text-decoration: none;
+  text-underline-offset: 0.2em;
   transition: color var(--transition-fast);
 }
 
@@ -60,86 +78,95 @@ img {
   display: block;
 }
 
-/* Layout Primitives */
-
-/* 1. Container - Constraints content width */
+/* Container */
 .container {
   width: 100%;
   max-width: var(--max-width-content);
   margin-left: auto;
   margin-right: auto;
-  padding-left: var(--space-6);
-  padding-right: var(--space-6);
+  padding-left: var(--space-5);
+  padding-right: var(--space-5);
 }
 
-/* 2. Section - Standard vertical spacing block */
-.section {
-  padding-top: 2.5rem;
-  padding-bottom: 2.5rem;
-}
 @media (min-width: 768px) {
-  .section {
-    padding-top: var(--space-16);
-    padding-bottom: var(--space-16);
+  .container {
+    padding-left: var(--space-8);
+    padding-right: var(--space-8);
   }
 }
 
-/* Dark mode theme section modifier with rich static ambient glow */
-.section-dark {
-  background: radial-gradient(circle at 15% 25%, rgba(37, 99, 235, 0.15), transparent 50%),
-              radial-gradient(circle at 85% 75%, rgba(234, 88, 12, 0.14), transparent 55%),
-              linear-gradient(180deg, #0b0f19 0%, #0f172a 100%);
-  color: var(--color-text-dark-primary);
-  position: relative;
-  border-top: 1px solid rgba(6, 182, 212, 0.25);
-  border-bottom: 1px solid rgba(234, 88, 12, 0.25);
+/* Section Rhythms */
+.section {
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+  background-color: var(--color-light-bg);
 }
 
-.section-dark h1, .section-dark h2, .section-dark h3, .section-dark h4 {
+@media (min-width: 1024px) {
+  .section {
+    padding-top: var(--space-24);
+    padding-bottom: var(--space-24);
+  }
+}
+
+.section-muted {
+  background-color: var(--color-light-surface);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.section-dark {
+  background-color: var(--color-dark-bg);
+  color: var(--color-text-dark-primary);
+  border-top: 1px solid var(--border-dark);
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.section-dark h1,
+.section-dark h2,
+.section-dark h3,
+.section-dark h4 {
   color: var(--color-text-dark-primary);
 }
+
 .section-dark p {
   color: var(--color-text-dark-secondary);
 }
 
-/* Muted light theme section modifier with rich vibrant warm & cyan contour blend */
-.section-muted {
-  background: linear-gradient(135deg, #f0f7ff 0%, #fff7ed 50%, #f0fdfa 100%);
-  border-top: 1px solid rgba(234, 88, 12, 0.2);
-  border-bottom: 1px solid rgba(37, 99, 235, 0.2);
-  position: relative;
+/* Editorial Eyebrow (Tracked Inter uppercase — plain text, NO pill badges) */
+.eyebrow,
+.section-label {
+  display: block;
+  font-family: var(--font-body);
+  font-size: var(--fs-2xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-primary);
+  margin-bottom: var(--space-3);
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
 }
 
-/* Dynamic Section Contour Line Separator - Static & Vibrant */
-.section-contour {
-  position: relative;
+.section-dark .eyebrow,
+.section-dark .section-label {
+  color: var(--color-dark-accent);
 }
 
-.section-contour::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background: linear-gradient(90deg, #2563eb 0%, #ea580c 50%, #06b6d4 100%);
-  box-shadow: 0 0 12px rgba(234, 88, 12, 0.3);
-}
-
-/* 3. Stack - Vertical flow primitive */
+/* Flow Primitives */
 .stack {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
 }
-.stack > * + * {
-  margin-top: var(--space-4);
-}
+.stack > * + * { margin-top: var(--space-4); }
 .stack-sm > * + * { margin-top: var(--space-2); }
 .stack-md > * + * { margin-top: var(--space-6); }
-.stack-lg > * + * { margin-top: var(--space-12); }
+.stack-lg > * + * { margin-top: var(--space-10); }
 
-/* 4. Cluster - Horizontal inline flex flow primitive */
 .cluster {
   display: flex;
   flex-wrap: wrap;
@@ -148,21 +175,17 @@ img {
 }
 .cluster-sm { gap: var(--space-2); }
 .cluster-md { gap: var(--space-6); }
-.cluster-lg { gap: var(--space-12); }
+.cluster-lg { gap: var(--space-10); }
 .cluster-between { justify-content: space-between; }
 .cluster-center { justify-content: center; }
 
-/* 5. Grid - Fluid multi-column layout primitive */
+/* Grids */
 .grid {
   display: grid;
   gap: var(--space-6);
 }
-.grid-2 {
-  grid-template-columns: 1fr;
-}
-.grid-3 {
-  grid-template-columns: 1fr;
-}
+.grid-2,
+.grid-3,
 .grid-4 {
   grid-template-columns: 1fr;
 }
@@ -181,17 +204,14 @@ img {
   .grid-4 { grid-template-columns: repeat(4, 1fr); }
 }
 
-/* Utility classes */
+/* Utilities */
 .text-center { text-align: center; }
 .text-right { text-align: right; }
-
 .text-primary { color: var(--color-primary) !important; }
 .text-secondary { color: var(--color-secondary) !important; }
 .text-muted { color: var(--color-text-light-muted) !important; }
 .section-dark .text-muted { color: var(--color-text-dark-muted) !important; }
-
 .font-heading { font-family: var(--font-heading); }
-
 .w-full { width: 100%; }
 
 .sr-only {
@@ -203,26 +223,25 @@ img {
   overflow: hidden;
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
-  border-radius: 0;
   border: 0;
 }
 
-/* Subpage Header Layout */
+/* Subpage Header */
 .page-header {
-  padding-top: 112px;
-  padding-bottom: var(--space-8);
+  padding-top: calc(var(--header-height) + var(--space-16));
+  padding-bottom: var(--space-12);
   background-color: var(--color-light-surface);
   border-bottom: 1px solid var(--border-light);
 }
 
 .page-title {
-  font-size: clamp(var(--fs-3xl), 6vw, var(--fs-5xl));
+  font-size: clamp(2rem, 4.5vw, var(--fs-5xl));
   margin-bottom: var(--space-4);
-  letter-spacing: -1px;
+  letter-spacing: -0.025em;
 }
 
 .lead-text {
-  font-weight: 500;
+  font-weight: 400;
   font-size: var(--fs-lg);
 }
 
@@ -242,20 +261,18 @@ img {
 }
 
 .max-width-md {
-  max-width: 800px;
+  max-width: 780px;
   margin-left: auto;
   margin-right: auto;
 }
 
-/* Margin and Spacing Helpers */
+/* Spacing Helpers */
 .mt-2 { margin-top: var(--space-2) !important; }
 .mt-4 { margin-top: var(--space-4) !important; }
 .mt-6 { margin-top: var(--space-6) !important; }
 .mt-8 { margin-top: var(--space-8) !important; }
-
 .mb-1 { margin-bottom: var(--space-1) !important; }
 .mb-2 { margin-bottom: var(--space-2) !important; }
 .mb-3 { margin-bottom: var(--space-3) !important; }
 .mb-4 { margin-bottom: var(--space-4) !important; }
 .mb-6 { margin-bottom: var(--space-6) !important; }
-

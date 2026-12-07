@@ -1,48 +1,70 @@
-/* CSS Variables & Design Tokens for JSR NetSol */
+/* ==========================================================================
+   JSR NetSol v5 — Swiss-Corporate Editorial Design Tokens (Light + Dark)
+   ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap');
 
 :root {
-  /* Color Palette - Premium Enterprise / Cybersecurity Theme */
-  --color-dark-bg: #0b0f19;       /* Deep slate base dark */
-  --color-dark-surface: #111827;  /* Deep dark panel */
-  --color-dark-card: #1f2937;     /* Elevated dark card */
-  
-  --color-light-bg: #ffffff;      /* Pure white */
-  --color-light-surface: #f8fafc; /* Soft off-white */
-  --color-light-card: #ffffff;    /* Card base */
-  
-  --color-text-dark-primary: #ffffff;
-  --color-text-dark-secondary: #cbd5e1;
-  --color-text-dark-muted: #94a3b8;
-  
-  --color-text-light-primary: #0f172a;   /* Deep charcoal */
-  --color-text-light-secondary: #475569; /* Slate grey */
-  --color-text-light-muted: #64748b;     /* Muted slate */
+  color-scheme: light;
 
-  /* Accents */
-  --color-primary: #2563eb;       /* Cobalt blue */
-  --color-primary-hover: #1d4ed8;
-  --color-secondary: #06b6d4;     /* Cybersecurity Cyan */
-  --color-secondary-hover: #0891b2;
-  --color-accent: #f59e0b;        /* Warn/Alert gold */
-  --color-accent-orange: #ea580c;  /* Warm Rust Orange */
-  --color-accent-orange-hover: #c2410c;
-  --color-accent-orange-bright: #f97316;
-  --color-success: #10b981;       /* Safe green */
-  --color-info: #3b82f6;
-  
-  /* Borders */
-  --border-light: #e2e8f0;
-  --border-dark: #374151;
-  --border-glow: rgba(37, 99, 235, 0.2);
-  --border-orange-glow: rgba(234, 88, 12, 0.3);
+  /* Light Mode Surfaces */
+  --color-light-bg: #FFFFFF;
+  --color-light-surface: #F6F7F9;
+  --color-light-card: #FFFFFF;
+  --surface-popover: #FFFFFF;
 
-  /* Fonts */
-  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  /* Always-Dark Editorial Band Surfaces */
+  --color-dark-bg: #0B1220;
+  --color-dark-surface: #111A2E;
+  --color-dark-card: #162238;
+  --surface-deep: #0B1220;
+
+  /* Ink & Text Hierarchy (Light Mode) */
+  --color-text-light-primary: #0B1220;
+  --color-text-light-secondary: #334155;
+  --color-text-light-muted: #526277;
+
+  /* Ink & Text Hierarchy (Always-Dark Bands) */
+  --color-text-dark-primary: #FFFFFF;
+  --color-text-dark-secondary: #CBD5E1;
+  --color-text-dark-muted: #94A3B8;
+
+  /* Brand Accents — Refined from JSR NetSol Mark (WCAG AA >= 4.5:1) */
+  --color-primary: #0F5288;
+  --color-primary-hover: #0A3C66;
+  --color-primary-subtle: rgba(15, 82, 136, 0.08);
+  --btn-primary-bg: #0F5288;
+  --btn-primary-hover: #0A3C66;
+  --btn-primary-fg: #FFFFFF;
+  --color-secondary: #157F8C;
+  --color-secondary-hover: #0F646F;
+  --color-dark-accent: #7DD3DF;
+
+  /* Legacy Aliases (Subpage Compatibility) */
+  --color-accent: var(--color-primary);
+  --color-accent-orange: var(--btn-primary-bg);
+  --color-accent-orange-hover: var(--btn-primary-hover);
+  --color-accent-orange-bright: var(--color-dark-accent);
+  --color-success: #0F766E;
+  --color-info: var(--color-primary);
+
+  /* Hairline Borders */
+  --border-light: #E2E8F0;
+  --border-light-strong: #CBD5E1;
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-dark-strong: rgba(255, 255, 255, 0.22);
+
+  /* Logo Plate (Protects brand/OEM/client marks across themes) */
+  --logo-plate-bg: #FFFFFF;
+  --logo-plate-border: #E2E8F0;
+
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* Typography Scale */
+  /* Type Scale */
+  --fs-2xs: 0.6875rem;  /* 11px */
   --fs-xs: 0.75rem;     /* 12px */
   --fs-sm: 0.875rem;    /* 14px */
   --fs-base: 1rem;      /* 16px */
@@ -52,47 +74,95 @@
   --fs-3xl: 2rem;       /* 32px */
   --fs-4xl: 2.5rem;     /* 40px */
   --fs-5xl: 3.25rem;    /* 52px */
-  --fs-6xl: 4rem;       /* 64px */
+  --fs-6xl: 3.75rem;    /* 60px */
 
   /* Line Heights */
-  --lh-tight: 1.2;
-  --lh-snug: 1.35;
-  --lh-normal: 1.5;
-  --lh-relaxed: 1.625;
+  --lh-tight: 1.12;
+  --lh-snug: 1.3;
+  --lh-normal: 1.55;
+  --lh-relaxed: 1.65;
 
-  /* Spacing Scale (4px base) */
-  --space-1: 0.25rem;  /* 4px */
-  --space-2: 0.5rem;   /* 8px */
-  --space-3: 0.75rem;  /* 12px */
-  --space-4: 1rem;     /* 16px */
-  --space-6: 1.5rem;   /* 24px */
-  --space-8: 2rem;     /* 32px */
-  --space-12: 3rem;    /* 48px */
-  --space-16: 4rem;    /* 64px */
-  --space-20: 5rem;    /* 80px */
-  --space-24: 6rem;    /* 96px */
-  --space-32: 8rem;    /* 128px */
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
 
-  /* Border Radii */
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 16px;
-  --radius-xl: 24px;
+  /* Radii — Sharp Swiss Architectural Corners */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
   --radius-full: 9999px;
 
-  /* Shadows */
-  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-  --shadow-glow: 0 0 20px rgba(37, 99, 235, 0.15);
-  --shadow-orange-glow: 0 0 24px rgba(234, 88, 12, 0.25);
+  /* Restrained Elevation */
+  --shadow-sm: 0 1px 2px rgba(11, 18, 32, 0.05);
+  --shadow-md: 0 6px 18px rgba(11, 18, 32, 0.08);
+  --shadow-lg: 0 16px 36px rgba(11, 18, 32, 0.12);
+  --shadow-xl: 0 24px 48px rgba(11, 18, 32, 0.16);
 
-  /* Animation transitions */
-  --transition-fast: 0.15s ease;
-  --transition-normal: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  /* Motion — Subtle & Restrained */
+  --transition-fast: 180ms ease-out;
+  --transition-normal: 240ms ease-out;
+  --transition-slow: 300ms ease-out;
 
-  /* Max Widths */
-  --max-width-content: 1200px;
+  /* Layout */
+  --max-width-content: 1280px;
+  --header-height: 76px;
+}
+
+/* ==========================================================================
+   Dark Theme Overrides (Explicit User Toggle via data-theme="dark")
+   Stepped dark surfaces: #070C17 deep -> #0B1220 base -> #111A2E elevated -> #18233A popovers
+   ========================================================================== */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-light-bg: #0B1220;
+  --color-light-surface: #111A2E;
+  --color-light-card: #111A2E;
+  --surface-popover: #18233A;
+
+  --color-dark-bg: #070C17;
+  --color-dark-surface: #111A2E;
+  --color-dark-card: #18233A;
+  --surface-deep: #070C17;
+
+  --color-text-light-primary: #F8FAFC;
+  --color-text-light-secondary: #CBD5E1;
+  --color-text-light-muted: #94A3B8;
+
+  /* Calibrated Dark Brand Accent (WCAG AA >= 4.5:1 on #0B1220 & #111A2E) */
+  --color-primary: #4DA3E8;
+  --color-primary-hover: #6BB5EE;
+  --color-primary-subtle: rgba(77, 163, 232, 0.14);
+  --btn-primary-bg: #4DA3E8;
+  --btn-primary-hover: #6BB5EE;
+  --btn-primary-fg: #070C17;
+  --color-secondary: #4DA3E8;
+  --color-secondary-hover: #6BB5EE;
+  --color-dark-accent: #6BB5EE;
+  --color-success: #2DD4BF;
+
+  --border-light: rgba(255, 255, 255, 0.12);
+  --border-light-strong: rgba(255, 255, 255, 0.22);
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-dark-strong: rgba(255, 255, 255, 0.22);
+
+  /* Crisp Light-Neutral Logo Plate in Dark Mode */
+  --logo-plate-bg: #F1F5F9;
+  --logo-plate-border: rgba(255, 255, 255, 0.16);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.55);
+  --shadow-xl: 0 24px 56px rgba(0, 0, 0, 0.65);
 }
