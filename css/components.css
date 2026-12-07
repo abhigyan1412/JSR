@@ -1488,11 +1488,6 @@ body.has-dark-hero .site-header:not(.scrolled):not(.mega-open) .hamburger {
   border-color: var(--border-dark);
 }
 
-:root[data-theme="dark"] .proof-logo img {
-  filter: invert(1) hue-rotate(180deg) brightness(1.1);
-  mix-blend-mode: screen;
-}
-
 .proof-sector {
   font-family: var(--font-body);
   font-size: var(--fs-2xs);
@@ -2294,11 +2289,6 @@ textarea.form-control { min-height: 104px; resize: vertical; }
 :root[data-theme="dark"] .customer-logo-box {
   background-color: #162238;
   border-color: var(--border-dark);
-}
-
-:root[data-theme="dark"] .customer-logo-img {
-  filter: invert(1) hue-rotate(180deg) brightness(1.1);
-  mix-blend-mode: screen;
 }
 
 .customer-badge {
