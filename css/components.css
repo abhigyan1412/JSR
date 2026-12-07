@@ -1464,10 +1464,10 @@ body.has-dark-hero .site-header:not(.scrolled):not(.mega-open) .hamburger {
 }
 
 .proof-logo {
-  height: 52px;
+  height: 76px;
   width: fit-content;
-  min-width: 132px;
-  padding: 0.45rem 0.9rem;
+  min-width: 168px;
+  padding: 0.6rem 1.15rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1478,8 +1478,8 @@ body.has-dark-hero .site-header:not(.scrolled):not(.mega-open) .hamburger {
 }
 
 .proof-logo img {
-  max-height: 34px;
-  max-width: 136px;
+  max-height: 51px;
+  max-width: 185px;
   object-fit: contain;
 }
 
@@ -2263,9 +2263,9 @@ textarea.form-control { min-height: 104px; resize: vertical; }
 .customer-card.hidden { display: none; }
 
 .customer-logo-box {
-  height: 48px;
+  height: 72px;
   width: 100%;
-  padding: 0.35rem 0.65rem;
+  padding: 0.5rem 0.75rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2276,8 +2276,8 @@ textarea.form-control { min-height: 104px; resize: vertical; }
 }
 
 .customer-logo-img {
-  max-height: 30px;
-  max-width: 120px;
+  max-height: 45px;
+  max-width: 168px;
   object-fit: contain;
 }
 
