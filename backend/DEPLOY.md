@@ -8,7 +8,7 @@ in a SQLite database on your VM and emails the team.
 Visitor ── jsrnetsol.com (GitHub Pages) ── form POST ──► api.jsrnetsol.com (Caddy, HTTPS)
                                                           └─► Node app :3000 (localhost only)
                                                                 ├─► SQLite /var/lib/jsr-inquiry/inquiries.db
-                                                                └─► OCI Email Delivery ─► sales@ / support@
+                                                                └─► OCI Email Delivery ─► team + submitter confirmation
 ```
 
 Web3Forms keeps working until step 7, so no inquiries are lost during the switch.
@@ -76,7 +76,7 @@ Caddy fetches the HTTPS certificate automatically once DNS (step 4) points at th
    Put a reminder in your calendar to renew the PAR before it expires.
 
 ## 7. Switch the website over
-1. Submit a test with curl from your PC (should return `{"ok":true,...}` and email sales@):
+1. Submit a test with curl from your PC (should return `{"ok":true,...}`, email the inquiry recipients, and send a confirmation email to the submitter):
    ```powershell
    curl.exe -s -X POST https://api.jsrnetsol.com/inquiry -H "Origin: https://jsrnetsol.com" -H "Content-Type: application/json" -d '{\"name\":\"Test\",\"company\":\"JSR\",\"role\":\"IT\",\"email\":\"test@jsrnetsol.com\",\"phone\":\"9810078410\",\"city\":\"Delhi\",\"interest\":\"storage\",\"privacy_consent\":\"Agreed\"}'
    ```
