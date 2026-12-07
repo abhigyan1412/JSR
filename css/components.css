@@ -1246,18 +1246,10 @@ body.has-dark-hero .site-header:not(.scrolled):not(.mega-open) .hamburger {
   max-height: 36px;
   max-width: 120px;
   object-fit: contain;
-  filter: grayscale(100%);
-  opacity: 0.78;
-  transition: filter var(--transition-normal), opacity var(--transition-normal);
 }
 
 .marquee-logo-cell:hover {
   border-color: var(--color-primary);
-}
-
-.marquee-logo-cell:hover img {
-  filter: grayscale(0%);
-  opacity: 1;
 }
 
 /* Expandable Partner Directory Drawer */
