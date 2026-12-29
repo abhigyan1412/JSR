@@ -980,6 +980,10 @@ body.has-dark-hero .site-header:not(.scrolled):not(.mega-open) .hamburger {
   max-width: 62ch;
 }
 
+.text-center .section-desc {
+  margin-inline: auto;
+}
+
 .section-dark .section-desc {
   color: var(--color-text-dark-secondary);
 }
